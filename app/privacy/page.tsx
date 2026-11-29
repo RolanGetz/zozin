@@ -1,4 +1,6 @@
 import type { Metadata } from "next"
+import Link from "next/link"
+import { PROSE } from "@/lib/prose"
 import { SITE } from "@/lib/site"
 
 export const metadata: Metadata = {
@@ -7,16 +9,12 @@ export const metadata: Metadata = {
 }
 
 function Contact() {
-  return (
-    <a href={`mailto:${SITE.contactEmail}`} className="font-medium text-primary underline-offset-4 hover:underline">
-      {SITE.contactEmail}
-    </a>
-  )
+  return <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
 }
 
 export default function PrivacyPage() {
   return (
-    <article className="mx-auto max-w-2xl space-y-10 leading-relaxed [&_h2]:mt-8 [&_h2]:mb-2 [&_h2]:text-lg [&_h2]:font-semibold [&_li]:mt-1 [&_ul]:list-disc [&_ul]:pl-5">
+    <article className={PROSE}>
       <header className="space-y-2">
         <h1 className="text-3xl font-bold tracking-tight">Privacy</h1>
         <p className="text-sm text-muted-foreground">Laatst bijgewerkt / last updated: {SITE.privacyUpdated}</p>
@@ -25,32 +23,43 @@ export default function PrivacyPage() {
       <section lang="nl" className="space-y-3">
         <p>
           {SITE.name} is een gratis, niet-commercieel hobbyproject om Nederlandse sterke werkwoorden te oefenen.
-          Er zijn geen accounts, geen advertenties en geen tracking-cookies.
+          Er zijn geen accounts, geen advertenties en geen tracking-cookies. We verkopen of delen geen gegevens.
         </p>
-        <h2>Wat we bewaren</h2>
+        <h2>Welke gegevens, waarvoor en hoe lang</h2>
         <ul>
           <li>
-            <strong>Alleen in je eigen browser</strong> (localStorage): je eigen selectie, de volgorde, je fouten en het
-            gekozen thema. Dit verlaat je apparaat niet; je wist het door de sitegegevens van je browser te wissen.
+            <strong>In je eigen browser</strong> (localStorage): je selectie, de volgorde, je fouten en het thema. Doel:
+            je voortgang onthouden. Dit verlaat je apparaat niet en blijft staan tot je de sitegegevens van je browser
+            wist.
           </li>
           <li>
-            <strong>Bezoekersstatistieken</strong> via Vercel Web Analytics: geanonimiseerd en zonder cookies, alleen
-            totalen zoals het aantal bezoeken per pagina.
+            <strong>Bezoekersstatistieken</strong> via Vercel Web Analytics: zonder cookies, alleen totalen zoals het
+            aantal bezoeken per pagina. Doel: zien welke pagina&apos;s gebruikt worden.
           </li>
           <li>
-            <strong>Serverlogs</strong> van onze hostingprovider Vercel (o.a. IP-adres en tijdstip), kort bewaard voor
-            beveiliging en foutopsporing.
+            <strong>Technische gegevens</strong> bij elk verzoek, zoals IP-adres, tijdstip en opgevraagde pagina. Doel:
+            beveiliging, misbruik beperken (maximaal aantal verzoeken per minuut per IP-adres) en foutopsporing. Wij
+            bewaren deze gegevens zelf niet; onze hostingprovider Vercel verwijdert de logs automatisch na korte tijd.
+          </li>
+          <li>
+            <strong>In ChatGPT en Claude</strong> ontvangt onze server alleen wat nodig is om een oefening te tonen en te
+            controleren: welke werkwoorden, je antwoorden en het gekozen hulpwerkwoord. Dit wordt niet opgeslagen en niet
+            aan een persoon gekoppeld. We lezen je gesprek, geheugen of bestanden niet.
           </li>
         </ul>
-        <h2>ChatGPT en Claude</h2>
+        <h2>Ontvangers</h2>
+        <ul>
+          <li>Vercel Inc. host de website en de server (verwerker).</li>
+          <li>
+            OpenAI of Anthropic, als je {SITE.name} in ChatGPT of Claude gebruikt: het gesprek valt onder hun eigen
+            privacybeleid.
+          </li>
+        </ul>
+        <h2>Jouw keuzes</h2>
         <p>
-          Als je {SITE.name} in ChatGPT of Claude gebruikt, ontvangt onze server alleen wat nodig is om een oefening te
-          tonen en te controleren: welke werkwoorden, je antwoorden en het gekozen hulpwerkwoord. We slaan dit niet op en
-          koppelen het niet aan een persoon. Het gesprek zelf valt onder het privacybeleid van OpenAI of Anthropic.
-        </p>
-        <h2>Contact</h2>
-        <p>
-          Vragen of een verzoek over je gegevens: <Contact />
+          Je kunt je opgeslagen voortgang op elk moment wissen via de instellingen van je browser. Omdat er geen account
+          is, bewaren wij niets dat we aan jou kunnen koppelen. Vragen of een verzoek over je gegevens: <Contact />. Zie
+          ook <Link href="/voorwaarden">Voorwaarden</Link> en <Link href="/hulp">Hulp</Link>.
         </p>
       </section>
 
@@ -60,31 +69,42 @@ export default function PrivacyPage() {
         <h2 className="mt-0!">Privacy policy (English)</h2>
         <p>
           {SITE.name} is a free, non-commercial hobby project for practising Dutch strong verbs. There are no accounts,
-          no ads and no tracking cookies.
+          no ads and no tracking cookies. We do not sell or share data.
         </p>
-        <h2>What is stored</h2>
+        <h2>What data, why, and for how long</h2>
         <ul>
           <li>
-            <strong>Only in your own browser</strong> (localStorage): your custom selection, order, mistakes and theme.
-            It never leaves your device; clearing your browser&apos;s site data removes it.
+            <strong>In your own browser</strong> (localStorage): your selection, order, mistakes and theme. Purpose:
+            remember your progress. It never leaves your device and stays until you clear your browser&apos;s site data.
           </li>
           <li>
-            <strong>Visitor statistics</strong> via Vercel Web Analytics: anonymised, cookieless, aggregate counts only.
+            <strong>Visitor statistics</strong> via Vercel Web Analytics: cookieless, aggregate counts only, such as
+            visits per page. Purpose: see which pages are used.
           </li>
           <li>
-            <strong>Server logs</strong> kept briefly by our host Vercel (such as IP address and time) for security and
-            debugging.
+            <strong>Technical data</strong> with every request, such as IP address, time and requested page. Purpose:
+            security, abuse prevention (a maximum number of requests per minute per IP address) and debugging. We do not
+            store this data ourselves; our host Vercel deletes its logs automatically after a short period.
+          </li>
+          <li>
+            <strong>In ChatGPT and Claude</strong> our server only receives what it needs to show and check an exercise:
+            verb ids, your answers and the chosen auxiliary. It is not stored and not linked to a person. We do not read
+            your conversation, memory or files.
           </li>
         </ul>
-        <h2>ChatGPT and Claude</h2>
+        <h2>Recipients</h2>
+        <ul>
+          <li>Vercel Inc. hosts the website and the server (processor).</li>
+          <li>
+            OpenAI or Anthropic, when you use {SITE.name} in ChatGPT or Claude: the conversation is governed by their own
+            privacy policy.
+          </li>
+        </ul>
+        <h2>Your choices</h2>
         <p>
-          When you use {SITE.name} inside ChatGPT or Claude, our server only receives what it needs to show and check an
-          exercise: verb ids, your answers and the chosen auxiliary. Nothing is stored or linked to a person. The
-          conversation itself is governed by OpenAI&apos;s or Anthropic&apos;s privacy policy.
-        </p>
-        <h2>Contact</h2>
-        <p>
-          Questions or data requests: <Contact />
+          You can delete your saved progress at any time in your browser settings. Because there is no account, we keep
+          nothing we could link to you. Questions or data requests: <Contact />. See also the{" "}
+          <Link href="/voorwaarden">terms of use</Link> and <Link href="/hulp">support</Link>.
         </p>
       </section>
     </article>

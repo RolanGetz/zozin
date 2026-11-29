@@ -3,7 +3,7 @@
 export function serviceWorkerSource(version: string): string {
   return `// ZoZin service worker: offline support for the trainer and the list.
 const CACHE = "zo-zin-${JSON.stringify(version).slice(1, -1)}"
-const PAGES = ["/", "/oefenen", "/lijst", "/chat", "/privacy"]
+const PAGES = ["/", "/oefenen", "/lijst", "/chat", "/privacy", "/voorwaarden", "/hulp"]
 
 self.addEventListener("install", event => {
   event.waitUntil(

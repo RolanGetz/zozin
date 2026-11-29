@@ -14,18 +14,23 @@ import {
   ToolInputError,
 } from "./tools"
 import { SITE } from "@/lib/site"
+import { ICON_96_DATA_URI } from "./icon-data"
 import { readTrainerHtml } from "./widget-html"
 
 /** Every tool only reads the bundled verb list: safe to call without confirmation. */
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const
 
-/** Icons let ChatGPT/Claude show our logo next to the connector instead of a broken image. */
+/**
+ * Icons let ChatGPT/Claude show our logo next to the connector. Claude only uses an inline PNG/JPEG
+ * data URI (64-128 px, under 10 KB) and drops SVG; other hosts may fetch the URLs.
+ */
 export const SERVER_INFO = {
   name: "zo-zin",
   title: SITE.name,
   version: "0.1.0",
   websiteUrl: SITE.url,
   icons: [
+    { src: ICON_96_DATA_URI, mimeType: "image/png", sizes: ["96x96"] },
     { src: `${SITE.url}/icons/icon-192.png`, mimeType: "image/png", sizes: ["192x192"] },
     { src: `${SITE.url}/icons/icon-512.png`, mimeType: "image/png", sizes: ["512x512"] },
     { src: `${SITE.url}/icon.svg`, mimeType: "image/svg+xml", sizes: ["any"] },
@@ -123,7 +128,7 @@ export function registerTools(server: McpServer): void {
     "list_verbs",
     {
       title: "List Dutch strong verbs",
-      description: "Lists verb ids and infinitives, optionally only B1 verbs or filtered by a search query. Use the ids with start_practice.",
+      description: "Lists verb ids and infinitives, optionally only B1 verbs or filtered by a search query. The ids are valid verbIds for start_practice.",
       inputSchema: listVerbsInput,
       outputSchema: listVerbsOutput,
       annotations: READ_ONLY,
