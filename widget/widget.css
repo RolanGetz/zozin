@@ -1,0 +1,14 @@
+/* Same theme as the website; Tailwind scans the widget and the shared components. */
+@import "../app/globals.css";
+@source "./";
+@source "../features/trainer";
+@source "../components/ui";
+
+:root {
+  /* No next/font in the widget: fall back to the system UI font. */
+  --font-geist-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  background: transparent;
+}

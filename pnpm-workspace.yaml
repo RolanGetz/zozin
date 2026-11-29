@@ -1,0 +1,8 @@
+allowBuilds:
+  sharp: true
+  "@tailwindcss/oxide": true
+minimumReleaseAgeExclude:
+  - lucide-react@1.81.0
+overrides:
+  # GHSA-68fv-2mgg-jv7q: transitive via next/postcss and @tailwindcss/node
+  source-map-js: ^1.2.2

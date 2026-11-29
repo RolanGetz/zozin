@@ -1,0 +1,3031 @@
+[
+  {
+    "id": "aanbieden",
+    "infinitive": "aanbieden",
+    "pastSingular": "bood aan",
+    "pastPlural": "boden aan",
+    "pastParticiple": "aangeboden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangeboden",
+    "levels": []
+  },
+  {
+    "id": "aandoen",
+    "infinitive": "aandoen",
+    "pastSingular": "deed aan",
+    "pastPlural": "deden aan",
+    "pastParticiple": "aangedaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangedaan",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "aankijken",
+    "infinitive": "aankijken",
+    "pastSingular": "keek aan",
+    "pastPlural": "keken aan",
+    "pastParticiple": "aangekeken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangekeken",
+    "levels": []
+  },
+  {
+    "id": "aankomen",
+    "infinitive": "aankomen",
+    "pastSingular": "kwam aan",
+    "pastPlural": "kwamen aan",
+    "pastParticiple": "aangekomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben aangekomen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "aannemen",
+    "infinitive": "aannemen",
+    "pastSingular": "nam aan",
+    "pastPlural": "namen aan",
+    "pastParticiple": "aangenomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangenomen",
+    "levels": []
+  },
+  {
+    "id": "aansluiten",
+    "infinitive": "aansluiten",
+    "pastSingular": "sloot aan",
+    "pastPlural": "sloten aan",
+    "pastParticiple": "aangesloten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangesloten",
+    "levels": []
+  },
+  {
+    "id": "aantrekken",
+    "infinitive": "aantrekken",
+    "pastSingular": "trok aan",
+    "pastPlural": "trokken aan",
+    "pastParticiple": "aangetrokken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangetrokken",
+    "levels": []
+  },
+  {
+    "id": "aanvragen",
+    "infinitive": "aanvragen",
+    "pastSingular": "vroeg aan",
+    "pastPlural": "vroegen aan",
+    "pastParticiple": "aangevraagd",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangevraagd",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "aanwijzen",
+    "infinitive": "aanwijzen",
+    "pastSingular": "wees aan",
+    "pastPlural": "wezen aan",
+    "pastParticiple": "aangewezen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangewezen",
+    "levels": []
+  },
+  {
+    "id": "aanzien",
+    "infinitive": "aanzien",
+    "pastSingular": "zag aan",
+    "pastPlural": "zagen aan",
+    "pastParticiple": "aangezien",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb aangezien",
+    "levels": []
+  },
+  {
+    "id": "achterblijven",
+    "infinitive": "achterblijven",
+    "pastSingular": "bleef achter",
+    "pastPlural": "bleven achter",
+    "pastParticiple": "achtergebleven",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben achtergebleven",
+    "levels": []
+  },
+  {
+    "id": "afhangen",
+    "infinitive": "afhangen",
+    "pastSingular": "hing af",
+    "pastPlural": "hingen af",
+    "pastParticiple": "afgehangen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb afgehangen",
+    "levels": []
+  },
+  {
+    "id": "afkomen",
+    "infinitive": "afkomen",
+    "pastSingular": "kwam af",
+    "pastPlural": "kwamen af",
+    "pastParticiple": "afgekomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben afgekomen",
+    "levels": []
+  },
+  {
+    "id": "aflopen",
+    "infinitive": "aflopen",
+    "pastSingular": "liep af",
+    "pastPlural": "liepen af",
+    "pastParticiple": "afgelopen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben afgelopen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "afnemen",
+    "infinitive": "afnemen",
+    "pastSingular": "nam af",
+    "pastPlural": "namen af",
+    "pastParticiple": "afgenomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb afgenomen",
+    "levels": []
+  },
+  {
+    "id": "afsluiten",
+    "infinitive": "afsluiten",
+    "pastSingular": "sloot af",
+    "pastPlural": "sloten af",
+    "pastParticiple": "afgesloten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb afgesloten",
+    "levels": []
+  },
+  {
+    "id": "afwassen",
+    "infinitive": "afwassen",
+    "pastSingular": "waste af",
+    "pastPlural": "wasten af",
+    "pastParticiple": "afgewassen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb afgewassen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "bakken",
+    "infinitive": "bakken",
+    "pastSingular": "bakte",
+    "pastPlural": "bakten",
+    "pastParticiple": "gebakken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gebakken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "barsten",
+    "infinitive": "barsten",
+    "pastSingular": "barstte",
+    "pastPlural": "barstten",
+    "pastParticiple": "gebarsten",
+    "auxiliary": "zijn",
+    "perfectTense": "het is gebarsten",
+    "levels": []
+  },
+  {
+    "id": "bedenken",
+    "infinitive": "bedenken",
+    "pastSingular": "bedacht",
+    "pastPlural": "bedachten",
+    "pastParticiple": "bedacht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bedacht",
+    "levels": []
+  },
+  {
+    "id": "bederven",
+    "infinitive": "bederven",
+    "pastSingular": "bedierf",
+    "pastPlural": "bedierven",
+    "pastParticiple": "bedorven",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben bedorven",
+    "levels": []
+  },
+  {
+    "id": "bedragen",
+    "infinitive": "bedragen",
+    "pastSingular": "bedroeg",
+    "pastPlural": "bedroegen",
+    "pastParticiple": "bedragen",
+    "auxiliary": "hebben",
+    "perfectTense": "het heeft bedragen",
+    "levels": []
+  },
+  {
+    "id": "bedriegen",
+    "infinitive": "bedriegen",
+    "pastSingular": "bedroog",
+    "pastPlural": "bedrogen",
+    "pastParticiple": "bedrogen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bedrogen",
+    "levels": []
+  },
+  {
+    "id": "beginnen",
+    "infinitive": "beginnen",
+    "pastSingular": "begon",
+    "pastPlural": "begonnen",
+    "pastParticiple": "begonnen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben begonnen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "begrijpen",
+    "infinitive": "begrijpen",
+    "pastSingular": "begreep",
+    "pastPlural": "begrepen",
+    "pastParticiple": "begrepen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb begrepen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "behangen",
+    "infinitive": "behangen",
+    "pastSingular": "behing",
+    "pastPlural": "behingen",
+    "pastParticiple": "behangen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb behangen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "behouden",
+    "infinitive": "behouden",
+    "pastSingular": "behield",
+    "pastPlural": "behielden",
+    "pastParticiple": "behouden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb behouden",
+    "levels": []
+  },
+  {
+    "id": "bekijken",
+    "infinitive": "bekijken",
+    "pastSingular": "bekeek",
+    "pastPlural": "bekeken",
+    "pastParticiple": "bekeken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bekeken",
+    "levels": []
+  },
+  {
+    "id": "beschrijven",
+    "infinitive": "beschrijven",
+    "pastSingular": "beschreef",
+    "pastPlural": "beschreven",
+    "pastParticiple": "beschreven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb beschreven",
+    "levels": []
+  },
+  {
+    "id": "besluiten",
+    "infinitive": "besluiten",
+    "pastSingular": "besloot",
+    "pastPlural": "besloten",
+    "pastParticiple": "besloten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb besloten",
+    "levels": []
+  },
+  {
+    "id": "bespreken",
+    "infinitive": "bespreken",
+    "pastSingular": "besprak",
+    "pastPlural": "bespraken",
+    "pastParticiple": "besproken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb besproken",
+    "levels": []
+  },
+  {
+    "id": "bestaan",
+    "infinitive": "bestaan",
+    "pastSingular": "bestond",
+    "pastPlural": "bestonden",
+    "pastParticiple": "bestaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bestaan",
+    "levels": []
+  },
+  {
+    "id": "betreffen",
+    "infinitive": "betreffen",
+    "pastSingular": "betrof",
+    "pastPlural": "betroffen",
+    "pastParticiple": "betroffen",
+    "auxiliary": "hebben",
+    "perfectTense": "het heeft betroffen",
+    "levels": []
+  },
+  {
+    "id": "betrekken",
+    "infinitive": "betrekken",
+    "pastSingular": "betrok",
+    "pastPlural": "betrokken",
+    "pastParticiple": "betrokken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb betrokken",
+    "levels": []
+  },
+  {
+    "id": "bevallen",
+    "infinitive": "bevallen",
+    "pastSingular": "beviel",
+    "pastPlural": "bevielen",
+    "pastParticiple": "bevallen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben bevallen",
+    "levels": []
+  },
+  {
+    "id": "bevelen",
+    "infinitive": "bevelen",
+    "pastSingular": "beval",
+    "pastPlural": "bevalen",
+    "pastParticiple": "bevolen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bevolen",
+    "levels": []
+  },
+  {
+    "id": "bevinden",
+    "infinitive": "bevinden",
+    "pastSingular": "bevond",
+    "pastPlural": "bevonden",
+    "pastParticiple": "bevonden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bevonden",
+    "levels": []
+  },
+  {
+    "id": "bewegen",
+    "infinitive": "bewegen",
+    "pastSingular": "bewoog",
+    "pastPlural": "bewogen",
+    "pastParticiple": "bewogen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bewogen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "bewijzen",
+    "infinitive": "bewijzen",
+    "pastSingular": "bewees",
+    "pastPlural": "bewezen",
+    "pastParticiple": "bewezen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bewezen",
+    "levels": []
+  },
+  {
+    "id": "bezitten",
+    "infinitive": "bezitten",
+    "pastSingular": "bezat",
+    "pastPlural": "bezaten",
+    "pastParticiple": "bezeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bezeten",
+    "levels": []
+  },
+  {
+    "id": "bezoeken",
+    "infinitive": "bezoeken",
+    "pastSingular": "bezocht",
+    "pastPlural": "bezochten",
+    "pastParticiple": "bezocht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb bezocht",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "bidden",
+    "infinitive": "bidden",
+    "pastSingular": "bad",
+    "pastPlural": "baden",
+    "pastParticiple": "gebeden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gebeden",
+    "levels": []
+  },
+  {
+    "id": "bieden",
+    "infinitive": "bieden",
+    "pastSingular": "bood",
+    "pastPlural": "boden",
+    "pastParticiple": "geboden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geboden",
+    "levels": []
+  },
+  {
+    "id": "bijten",
+    "infinitive": "bijten",
+    "pastSingular": "beet",
+    "pastPlural": "beten",
+    "pastParticiple": "gebeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gebeten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "binden",
+    "infinitive": "binden",
+    "pastSingular": "bond",
+    "pastPlural": "bonden",
+    "pastParticiple": "gebonden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gebonden",
+    "levels": []
+  },
+  {
+    "id": "blazen",
+    "infinitive": "blazen",
+    "pastSingular": "blies",
+    "pastPlural": "bliezen",
+    "pastParticiple": "geblazen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geblazen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "blijken",
+    "infinitive": "blijken",
+    "pastSingular": "bleek",
+    "pastPlural": "bleken",
+    "pastParticiple": "gebleken",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gebleken",
+    "levels": []
+  },
+  {
+    "id": "blijven",
+    "infinitive": "blijven",
+    "pastSingular": "bleef",
+    "pastPlural": "bleven",
+    "pastParticiple": "gebleven",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gebleven",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "blinken",
+    "infinitive": "blinken",
+    "pastSingular": "blonk",
+    "pastPlural": "blonken",
+    "pastParticiple": "geblonken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geblonken",
+    "levels": []
+  },
+  {
+    "id": "braden",
+    "infinitive": "braden",
+    "pastSingular": "braadde",
+    "pastPlural": "braadden",
+    "pastParticiple": "gebraden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gebraden",
+    "levels": []
+  },
+  {
+    "id": "breken",
+    "infinitive": "breken",
+    "pastSingular": "brak",
+    "pastPlural": "braken",
+    "pastParticiple": "gebroken",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gebroken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "brengen",
+    "infinitive": "brengen",
+    "pastSingular": "bracht",
+    "pastPlural": "brachten",
+    "pastParticiple": "gebracht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gebracht",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "brouwen",
+    "infinitive": "brouwen",
+    "pastSingular": "brouwde",
+    "pastPlural": "brouwden",
+    "pastParticiple": "gebrouwen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gebrouwen",
+    "levels": []
+  },
+  {
+    "id": "buigen",
+    "infinitive": "buigen",
+    "pastSingular": "boog",
+    "pastPlural": "bogen",
+    "pastParticiple": "gebogen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gebogen",
+    "levels": []
+  },
+  {
+    "id": "deelnemen",
+    "infinitive": "deelnemen",
+    "pastSingular": "nam deel",
+    "pastPlural": "namen deel",
+    "pastParticiple": "deelgenomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb deelgenomen",
+    "levels": []
+  },
+  {
+    "id": "denken",
+    "infinitive": "denken",
+    "pastSingular": "dacht",
+    "pastPlural": "dachten",
+    "pastParticiple": "gedacht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gedacht",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "doen",
+    "infinitive": "doen",
+    "pastSingular": "deed",
+    "pastPlural": "deden",
+    "pastParticiple": "gedaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gedaan",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "doorbrengen",
+    "infinitive": "doorbrengen",
+    "pastSingular": "bracht door",
+    "pastPlural": "brachten door",
+    "pastParticiple": "doorgebracht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb doorgebracht",
+    "levels": []
+  },
+  {
+    "id": "doordringen",
+    "infinitive": "doordringen",
+    "pastSingular": "drong door",
+    "pastPlural": "drongen door",
+    "pastParticiple": "doorgedrongen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben doorgedrongen",
+    "levels": []
+  },
+  {
+    "id": "doorgaan",
+    "infinitive": "doorgaan",
+    "pastSingular": "ging door",
+    "pastPlural": "gingen door",
+    "pastParticiple": "doorgegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben doorgegaan",
+    "levels": []
+  },
+  {
+    "id": "doorlopen",
+    "infinitive": "doorlopen",
+    "pastSingular": "liep door",
+    "pastPlural": "liepen door",
+    "pastParticiple": "doorgelopen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben doorgelopen",
+    "levels": []
+  },
+  {
+    "id": "dragen",
+    "infinitive": "dragen",
+    "pastSingular": "droeg",
+    "pastPlural": "droegen",
+    "pastParticiple": "gedragen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gedragen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "drijven",
+    "infinitive": "drijven",
+    "pastSingular": "dreef",
+    "pastPlural": "dreven",
+    "pastParticiple": "gedreven",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gedreven",
+    "levels": []
+  },
+  {
+    "id": "dringen",
+    "infinitive": "dringen",
+    "pastSingular": "drong",
+    "pastPlural": "drongen",
+    "pastParticiple": "gedrongen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gedrongen",
+    "levels": []
+  },
+  {
+    "id": "drinken",
+    "infinitive": "drinken",
+    "pastSingular": "dronk",
+    "pastPlural": "dronken",
+    "pastParticiple": "gedronken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gedronken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "duiken",
+    "infinitive": "duiken",
+    "pastSingular": "dook",
+    "pastPlural": "doken",
+    "pastParticiple": "gedoken",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gedoken",
+    "levels": []
+  },
+  {
+    "id": "dwingen",
+    "infinitive": "dwingen",
+    "pastSingular": "dwong",
+    "pastPlural": "dwongen",
+    "pastParticiple": "gedwongen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gedwongen",
+    "levels": []
+  },
+  {
+    "id": "ervaren",
+    "infinitive": "ervaren",
+    "pastSingular": "ervoer",
+    "pastPlural": "ervoeren",
+    "pastParticiple": "ervaren",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb ervaren",
+    "levels": []
+  },
+  {
+    "id": "eten",
+    "infinitive": "eten",
+    "pastSingular": "at",
+    "pastPlural": "aten",
+    "pastParticiple": "gegeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gegeten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "gaan",
+    "infinitive": "gaan",
+    "pastSingular": "ging",
+    "pastPlural": "gingen",
+    "pastParticiple": "gegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gegaan",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "gebieden",
+    "infinitive": "gebieden",
+    "pastSingular": "gebood",
+    "pastPlural": "geboden",
+    "pastParticiple": "geboden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geboden",
+    "levels": []
+  },
+  {
+    "id": "gelden",
+    "infinitive": "gelden",
+    "pastSingular": "gold",
+    "pastPlural": "golden",
+    "pastParticiple": "gegolden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gegolden",
+    "levels": []
+  },
+  {
+    "id": "genezen",
+    "infinitive": "genezen",
+    "pastSingular": "genas",
+    "pastPlural": "genazen",
+    "pastParticiple": "genezen",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben genezen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "genieten",
+    "infinitive": "genieten",
+    "pastSingular": "genoot",
+    "pastPlural": "genoten",
+    "pastParticiple": "genoten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb genoten",
+    "levels": []
+  },
+  {
+    "id": "geven",
+    "infinitive": "geven",
+    "pastSingular": "gaf",
+    "pastPlural": "gaven",
+    "pastParticiple": "gegeven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gegeven",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "gieten",
+    "infinitive": "gieten",
+    "pastSingular": "goot",
+    "pastPlural": "goten",
+    "pastParticiple": "gegoten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gegoten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "glijden",
+    "infinitive": "glijden",
+    "pastSingular": "gleed",
+    "pastPlural": "gleden",
+    "pastParticiple": "gegleden",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gegleden",
+    "levels": []
+  },
+  {
+    "id": "glimmen",
+    "infinitive": "glimmen",
+    "pastSingular": "glom",
+    "pastPlural": "glommen",
+    "pastParticiple": "geglommen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geglommen",
+    "levels": []
+  },
+  {
+    "id": "graven",
+    "infinitive": "graven",
+    "pastSingular": "groef",
+    "pastPlural": "groeven",
+    "pastParticiple": "gegraven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gegraven",
+    "levels": []
+  },
+  {
+    "id": "grijpen",
+    "infinitive": "grijpen",
+    "pastSingular": "greep",
+    "pastPlural": "grepen",
+    "pastParticiple": "gegrepen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gegrepen",
+    "levels": []
+  },
+  {
+    "id": "hangen",
+    "infinitive": "hangen",
+    "pastSingular": "hing",
+    "pastPlural": "hingen",
+    "pastParticiple": "gehangen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gehangen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "hebben",
+    "infinitive": "hebben",
+    "pastSingular": "had",
+    "pastPlural": "hadden",
+    "pastParticiple": "gehad",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gehad",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "heffen",
+    "infinitive": "heffen",
+    "pastSingular": "hief",
+    "pastPlural": "hieven",
+    "pastParticiple": "geheven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geheven",
+    "levels": []
+  },
+  {
+    "id": "helpen",
+    "infinitive": "helpen",
+    "pastSingular": "hielp",
+    "pastPlural": "hielpen",
+    "pastParticiple": "geholpen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geholpen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "hijsen",
+    "infinitive": "hijsen",
+    "pastSingular": "hees",
+    "pastPlural": "hesen",
+    "pastParticiple": "gehesen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gehesen",
+    "levels": []
+  },
+  {
+    "id": "houden",
+    "infinitive": "houden",
+    "pastSingular": "hield",
+    "pastPlural": "hielden",
+    "pastParticiple": "gehouden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gehouden",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "inhouden",
+    "infinitive": "inhouden",
+    "pastSingular": "hield in",
+    "pastPlural": "hielden in",
+    "pastParticiple": "ingehouden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb ingehouden",
+    "levels": []
+  },
+  {
+    "id": "ingaan",
+    "infinitive": "ingaan",
+    "pastSingular": "ging in",
+    "pastPlural": "gingen in",
+    "pastParticiple": "ingegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben ingegaan",
+    "levels": []
+  },
+  {
+    "id": "innemen",
+    "infinitive": "innemen",
+    "pastSingular": "nam in",
+    "pastPlural": "namen in",
+    "pastParticiple": "ingenomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb ingenomen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "inzien",
+    "infinitive": "inzien",
+    "pastSingular": "zag in",
+    "pastPlural": "zagen in",
+    "pastParticiple": "ingezien",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb ingezien",
+    "levels": []
+  },
+  {
+    "id": "kiezen",
+    "infinitive": "kiezen",
+    "pastSingular": "koos",
+    "pastPlural": "kozen",
+    "pastParticiple": "gekozen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gekozen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "kijken",
+    "infinitive": "kijken",
+    "pastSingular": "keek",
+    "pastPlural": "keken",
+    "pastParticiple": "gekeken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gekeken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "klimmen",
+    "infinitive": "klimmen",
+    "pastSingular": "klom",
+    "pastPlural": "klommen",
+    "pastParticiple": "geklommen",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben geklommen",
+    "levels": []
+  },
+  {
+    "id": "klinken",
+    "infinitive": "klinken",
+    "pastSingular": "klonk",
+    "pastPlural": "klonken",
+    "pastParticiple": "geklonken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geklonken",
+    "levels": []
+  },
+  {
+    "id": "knijpen",
+    "infinitive": "knijpen",
+    "pastSingular": "kneep",
+    "pastPlural": "knepen",
+    "pastParticiple": "geknepen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geknepen",
+    "levels": []
+  },
+  {
+    "id": "komen",
+    "infinitive": "komen",
+    "pastSingular": "kwam",
+    "pastPlural": "kwamen",
+    "pastParticiple": "gekomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gekomen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "kopen",
+    "infinitive": "kopen",
+    "pastSingular": "kocht",
+    "pastPlural": "kochten",
+    "pastParticiple": "gekocht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gekocht",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "krijgen",
+    "infinitive": "krijgen",
+    "pastSingular": "kreeg",
+    "pastPlural": "kregen",
+    "pastParticiple": "gekregen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gekregen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "krimpen",
+    "infinitive": "krimpen",
+    "pastSingular": "kromp",
+    "pastPlural": "krompen",
+    "pastParticiple": "gekrompen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gekrompen",
+    "levels": []
+  },
+  {
+    "id": "kruipen",
+    "infinitive": "kruipen",
+    "pastSingular": "kroop",
+    "pastPlural": "kropen",
+    "pastParticiple": "gekropen",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gekropen",
+    "levels": []
+  },
+  {
+    "id": "kunnen",
+    "infinitive": "kunnen",
+    "pastSingular": "kon",
+    "pastPlural": "konden",
+    "pastParticiple": "gekund",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gekund",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "lachen",
+    "infinitive": "lachen",
+    "pastSingular": "lachte",
+    "pastPlural": "lachten",
+    "pastParticiple": "gelachen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gelachen",
+    "levels": []
+  },
+  {
+    "id": "laden",
+    "infinitive": "laden",
+    "pastSingular": "laadde",
+    "pastPlural": "laadden",
+    "pastParticiple": "geladen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geladen",
+    "levels": []
+  },
+  {
+    "id": "laten",
+    "infinitive": "laten",
+    "pastSingular": "liet",
+    "pastPlural": "lieten",
+    "pastParticiple": "gelaten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gelaten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "lezen",
+    "infinitive": "lezen",
+    "pastSingular": "las",
+    "pastPlural": "lazen",
+    "pastParticiple": "gelezen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gelezen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "liegen",
+    "infinitive": "liegen",
+    "pastSingular": "loog",
+    "pastPlural": "logen",
+    "pastParticiple": "gelogen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gelogen",
+    "levels": []
+  },
+  {
+    "id": "liggen",
+    "infinitive": "liggen",
+    "pastSingular": "lag",
+    "pastPlural": "lagen",
+    "pastParticiple": "gelegen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gelegen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "lijden",
+    "infinitive": "lijden",
+    "pastSingular": "leed",
+    "pastPlural": "leden",
+    "pastParticiple": "geleden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geleden",
+    "levels": []
+  },
+  {
+    "id": "lijken",
+    "infinitive": "lijken",
+    "pastSingular": "leek",
+    "pastPlural": "leken",
+    "pastParticiple": "geleken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geleken",
+    "levels": []
+  },
+  {
+    "id": "lopen",
+    "infinitive": "lopen",
+    "pastSingular": "liep",
+    "pastPlural": "liepen",
+    "pastParticiple": "gelopen",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gelopen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "malen",
+    "infinitive": "malen",
+    "pastSingular": "maalde",
+    "pastPlural": "maalden",
+    "pastParticiple": "gemalen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gemalen",
+    "levels": []
+  },
+  {
+    "id": "meebrengen",
+    "infinitive": "meebrengen",
+    "pastSingular": "bracht mee",
+    "pastPlural": "brachten mee",
+    "pastParticiple": "meegebracht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb meegebracht",
+    "levels": []
+  },
+  {
+    "id": "meedoen",
+    "infinitive": "meedoen",
+    "pastSingular": "deed mee",
+    "pastPlural": "deden mee",
+    "pastParticiple": "meegedaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb meegedaan",
+    "levels": []
+  },
+  {
+    "id": "meegaan",
+    "infinitive": "meegaan",
+    "pastSingular": "ging mee",
+    "pastPlural": "gingen mee",
+    "pastParticiple": "meegegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben meegegaan",
+    "levels": []
+  },
+  {
+    "id": "meevallen",
+    "infinitive": "meevallen",
+    "pastSingular": "viel mee",
+    "pastPlural": "vielen mee",
+    "pastParticiple": "meegevallen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben meegevallen",
+    "levels": []
+  },
+  {
+    "id": "meenemen",
+    "infinitive": "meenemen",
+    "pastSingular": "nam mee",
+    "pastPlural": "namen mee",
+    "pastParticiple": "meegenomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb meegenomen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "melken",
+    "infinitive": "melken",
+    "pastSingular": "molk",
+    "pastPlural": "molken",
+    "pastParticiple": "gemolken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gemolken",
+    "levels": []
+  },
+  {
+    "id": "meten",
+    "infinitive": "meten",
+    "pastSingular": "mat",
+    "pastPlural": "maten",
+    "pastParticiple": "gemeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gemeten",
+    "levels": []
+  },
+  {
+    "id": "moeten",
+    "infinitive": "moeten",
+    "pastSingular": "moest",
+    "pastPlural": "moesten",
+    "pastParticiple": "gemoeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gemoeten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "mogen",
+    "infinitive": "mogen",
+    "pastSingular": "mocht",
+    "pastPlural": "mochten",
+    "pastParticiple": "gemogen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gemogen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "nadenken",
+    "infinitive": "nadenken",
+    "pastSingular": "dacht na",
+    "pastPlural": "dachten na",
+    "pastParticiple": "nagedacht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb nagedacht",
+    "levels": []
+  },
+  {
+    "id": "nakijken",
+    "infinitive": "nakijken",
+    "pastSingular": "keek na",
+    "pastPlural": "keken na",
+    "pastParticiple": "nagekeken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb nagekeken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "nemen",
+    "infinitive": "nemen",
+    "pastSingular": "nam",
+    "pastPlural": "namen",
+    "pastParticiple": "genomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb genomen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "nijpen",
+    "infinitive": "nijpen",
+    "pastSingular": "neep",
+    "pastPlural": "nepen",
+    "pastParticiple": "genepen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb genepen",
+    "levels": []
+  },
+  {
+    "id": "omdraaien",
+    "infinitive": "omdraaien",
+    "pastSingular": "draaide om",
+    "pastPlural": "draaiden om",
+    "pastParticiple": "omgedraaid",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb omgedraaid",
+    "levels": []
+  },
+  {
+    "id": "omgaan",
+    "infinitive": "omgaan",
+    "pastSingular": "ging om",
+    "pastPlural": "gingen om",
+    "pastParticiple": "omgegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben omgegaan",
+    "levels": []
+  },
+  {
+    "id": "omkeren",
+    "infinitive": "omkeren",
+    "pastSingular": "keerde om",
+    "pastPlural": "keerden om",
+    "pastParticiple": "omgekeerd",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb omgekeerd",
+    "levels": []
+  },
+  {
+    "id": "onderzoeken",
+    "infinitive": "onderzoeken",
+    "pastSingular": "onderzocht",
+    "pastPlural": "onderzochten",
+    "pastParticiple": "onderzocht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb onderzocht",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "ontbijten",
+    "infinitive": "ontbijten",
+    "pastSingular": "ontbeet",
+    "pastPlural": "ontbeten",
+    "pastParticiple": "ontbeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb ontbeten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "ontbreken",
+    "infinitive": "ontbreken",
+    "pastSingular": "ontbrak",
+    "pastPlural": "ontbraken",
+    "pastParticiple": "ontbroken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb ontbroken",
+    "levels": []
+  },
+  {
+    "id": "onthouden",
+    "infinitive": "onthouden",
+    "pastSingular": "onthield",
+    "pastPlural": "onthielden",
+    "pastParticiple": "onthouden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb onthouden",
+    "levels": []
+  },
+  {
+    "id": "ontstaan",
+    "infinitive": "ontstaan",
+    "pastSingular": "ontstond",
+    "pastPlural": "ontstonden",
+    "pastParticiple": "ontstaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben ontstaan",
+    "levels": []
+  },
+  {
+    "id": "ontvangen",
+    "infinitive": "ontvangen",
+    "pastSingular": "ontving",
+    "pastPlural": "ontvingen",
+    "pastParticiple": "ontvangen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb ontvangen",
+    "levels": []
+  },
+  {
+    "id": "opbrengen",
+    "infinitive": "opbrengen",
+    "pastSingular": "bracht op",
+    "pastPlural": "brachten op",
+    "pastParticiple": "opgebracht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgebracht",
+    "levels": []
+  },
+  {
+    "id": "opendoen",
+    "infinitive": "opendoen",
+    "pastSingular": "deed open",
+    "pastPlural": "deden open",
+    "pastParticiple": "opengedaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opengedaan",
+    "levels": []
+  },
+  {
+    "id": "opeten",
+    "infinitive": "opeten",
+    "pastSingular": "at op",
+    "pastPlural": "aten op",
+    "pastParticiple": "opgegeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgegeten",
+    "levels": []
+  },
+  {
+    "id": "opgaan",
+    "infinitive": "opgaan",
+    "pastSingular": "ging op",
+    "pastPlural": "gingen op",
+    "pastParticiple": "opgegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben opgegaan",
+    "levels": []
+  },
+  {
+    "id": "opgeven",
+    "infinitive": "opgeven",
+    "pastSingular": "gaf op",
+    "pastPlural": "gaven op",
+    "pastParticiple": "opgegeven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgegeven",
+    "levels": []
+  },
+  {
+    "id": "opheffen",
+    "infinitive": "opheffen",
+    "pastSingular": "hief op",
+    "pastPlural": "hieven op",
+    "pastParticiple": "opgeheven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgeheven",
+    "levels": []
+  },
+  {
+    "id": "ophouden",
+    "infinitive": "ophouden",
+    "pastSingular": "hield op",
+    "pastPlural": "hielden op",
+    "pastParticiple": "opgehouden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgehouden",
+    "levels": []
+  },
+  {
+    "id": "opkijken",
+    "infinitive": "opkijken",
+    "pastSingular": "keek op",
+    "pastPlural": "keken op",
+    "pastParticiple": "opgekeken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgekeken",
+    "levels": []
+  },
+  {
+    "id": "opkomen",
+    "infinitive": "opkomen",
+    "pastSingular": "kwam op",
+    "pastPlural": "kwamen op",
+    "pastParticiple": "opgekomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben opgekomen",
+    "levels": []
+  },
+  {
+    "id": "oplopen",
+    "infinitive": "oplopen",
+    "pastSingular": "liep op",
+    "pastPlural": "liepen op",
+    "pastParticiple": "opgelopen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben opgelopen",
+    "levels": []
+  },
+  {
+    "id": "opnemen",
+    "infinitive": "opnemen",
+    "pastSingular": "nam op",
+    "pastPlural": "namen op",
+    "pastParticiple": "opgenomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgenomen",
+    "levels": []
+  },
+  {
+    "id": "opschieten",
+    "infinitive": "opschieten",
+    "pastSingular": "schoot op",
+    "pastPlural": "schoten op",
+    "pastParticiple": "opgeschoten",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben opgeschoten",
+    "levels": []
+  },
+  {
+    "id": "opstaan",
+    "infinitive": "opstaan",
+    "pastSingular": "stond op",
+    "pastPlural": "stonden op",
+    "pastParticiple": "opgestaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben opgestaan",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "optreden",
+    "infinitive": "optreden",
+    "pastSingular": "trad op",
+    "pastPlural": "traden op",
+    "pastParticiple": "opgetreden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgetreden",
+    "levels": []
+  },
+  {
+    "id": "optrekken",
+    "infinitive": "optrekken",
+    "pastSingular": "trok op",
+    "pastPlural": "trokken op",
+    "pastParticiple": "opgetrokken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgetrokken",
+    "levels": []
+  },
+  {
+    "id": "opvallen",
+    "infinitive": "opvallen",
+    "pastSingular": "viel op",
+    "pastPlural": "vielen op",
+    "pastParticiple": "opgevallen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben opgevallen",
+    "levels": []
+  },
+  {
+    "id": "opzoeken",
+    "infinitive": "opzoeken",
+    "pastSingular": "zocht op",
+    "pastPlural": "zochten op",
+    "pastParticiple": "opgezocht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb opgezocht",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "overblijven",
+    "infinitive": "overblijven",
+    "pastSingular": "bleef over",
+    "pastPlural": "bleven over",
+    "pastParticiple": "overgebleven",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben overgebleven",
+    "levels": []
+  },
+  {
+    "id": "overgaan",
+    "infinitive": "overgaan",
+    "pastSingular": "ging over",
+    "pastPlural": "gingen over",
+    "pastParticiple": "overgegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben overgegaan",
+    "levels": []
+  },
+  {
+    "id": "overlijden",
+    "infinitive": "overlijden",
+    "pastSingular": "overleed",
+    "pastPlural": "overleden",
+    "pastParticiple": "overleden",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben overleden",
+    "levels": []
+  },
+  {
+    "id": "oversteken",
+    "infinitive": "oversteken",
+    "pastSingular": "stak over",
+    "pastPlural": "staken over",
+    "pastParticiple": "overgestoken",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben overgestoken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "overwegen",
+    "infinitive": "overwegen",
+    "pastSingular": "overwoog",
+    "pastPlural": "overwogen",
+    "pastParticiple": "overwogen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb overwogen",
+    "levels": []
+  },
+  {
+    "id": "plaatsvinden",
+    "infinitive": "plaatsvinden",
+    "pastSingular": "vond plaats",
+    "pastPlural": "vonden plaats",
+    "pastParticiple": "plaatsgevonden",
+    "auxiliary": "hebben",
+    "perfectTense": "het heeft plaatsgevonden",
+    "levels": []
+  },
+  {
+    "id": "prijzen-loven",
+    "infinitive": "prijzen",
+    "hint": "loven, roemen",
+    "pastSingular": "prees",
+    "pastPlural": "prezen",
+    "pastParticiple": "geprezen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geprezen",
+    "levels": []
+  },
+  {
+    "id": "prijzen-prijs",
+    "infinitive": "prijzen",
+    "hint": "een prijs geven",
+    "pastSingular": "prijsde",
+    "pastPlural": "prijsden",
+    "pastParticiple": "geprijsd",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geprijsd",
+    "levels": []
+  },
+  {
+    "id": "raden",
+    "infinitive": "raden",
+    "pastSingular": "raadde/ried",
+    "pastPlural": "raadden/rieden",
+    "pastParticiple": "geraden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geraden",
+    "levels": []
+  },
+  {
+    "id": "rieken",
+    "infinitive": "rieken",
+    "pastSingular": "rook",
+    "pastPlural": "roken",
+    "pastParticiple": "geroken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geroken",
+    "levels": []
+  },
+  {
+    "id": "rijden",
+    "infinitive": "rijden",
+    "pastSingular": "reed",
+    "pastPlural": "reden",
+    "pastParticiple": "gereden",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gereden",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "rijzen",
+    "infinitive": "rijzen",
+    "pastSingular": "rees",
+    "pastPlural": "rezen",
+    "pastParticiple": "gerezen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gerezen",
+    "levels": []
+  },
+  {
+    "id": "roepen",
+    "infinitive": "roepen",
+    "pastSingular": "riep",
+    "pastPlural": "riepen",
+    "pastParticiple": "geroepen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geroepen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "ruiken",
+    "infinitive": "ruiken",
+    "pastSingular": "rook",
+    "pastPlural": "roken",
+    "pastParticiple": "geroken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geroken",
+    "levels": []
+  },
+  {
+    "id": "scheiden",
+    "infinitive": "scheiden",
+    "pastSingular": "scheidde",
+    "pastPlural": "scheidden",
+    "pastParticiple": "gescheiden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gescheiden",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "schelden",
+    "infinitive": "schelden",
+    "pastSingular": "schold",
+    "pastPlural": "scholden",
+    "pastParticiple": "gescholden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gescholden",
+    "levels": []
+  },
+  {
+    "id": "schenden",
+    "infinitive": "schenden",
+    "pastSingular": "schond",
+    "pastPlural": "schonden",
+    "pastParticiple": "geschonden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geschonden",
+    "levels": []
+  },
+  {
+    "id": "schenken",
+    "infinitive": "schenken",
+    "pastSingular": "schonk",
+    "pastPlural": "schonken",
+    "pastParticiple": "geschonken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geschonken",
+    "levels": []
+  },
+  {
+    "id": "scheppen",
+    "infinitive": "scheppen",
+    "pastSingular": "schiep",
+    "pastPlural": "schiepen",
+    "pastParticiple": "geschapen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geschapen",
+    "levels": []
+  },
+  {
+    "id": "scheren",
+    "infinitive": "scheren",
+    "hint": "baard of wol afsnijden",
+    "pastSingular": "schoor",
+    "pastPlural": "schoren",
+    "pastParticiple": "geschoren",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geschoren",
+    "levels": []
+  },
+  {
+    "id": "scheren-langs",
+    "infinitive": "scheren",
+    "hint": "snel langs iets bewegen",
+    "pastSingular": "scheerde",
+    "pastPlural": "scheerden",
+    "pastParticiple": "gescheerd",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gescheerd",
+    "levels": []
+  },
+  {
+    "id": "schieten",
+    "infinitive": "schieten",
+    "pastSingular": "schoot",
+    "pastPlural": "schoten",
+    "pastParticiple": "geschoten",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben geschoten",
+    "levels": []
+  },
+  {
+    "id": "schijnen",
+    "infinitive": "schijnen",
+    "pastSingular": "scheen",
+    "pastPlural": "schenen",
+    "pastParticiple": "geschenen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geschenen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "schrijven",
+    "infinitive": "schrijven",
+    "pastSingular": "schreef",
+    "pastPlural": "schreven",
+    "pastParticiple": "geschreven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geschreven",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "schrikken",
+    "infinitive": "schrikken",
+    "pastSingular": "schrok",
+    "pastPlural": "schrokken",
+    "pastParticiple": "geschrokken",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben geschrokken",
+    "levels": []
+  },
+  {
+    "id": "schuiven",
+    "infinitive": "schuiven",
+    "pastSingular": "schoof",
+    "pastPlural": "schoven",
+    "pastParticiple": "geschoven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geschoven",
+    "levels": []
+  },
+  {
+    "id": "slaan",
+    "infinitive": "slaan",
+    "pastSingular": "sloeg",
+    "pastPlural": "sloegen",
+    "pastParticiple": "geslagen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geslagen",
+    "levels": []
+  },
+  {
+    "id": "slapen",
+    "infinitive": "slapen",
+    "pastSingular": "sliep",
+    "pastPlural": "sliepen",
+    "pastParticiple": "geslapen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geslapen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "sluipen",
+    "infinitive": "sluipen",
+    "pastSingular": "sloop",
+    "pastPlural": "slopen",
+    "pastParticiple": "geslopen",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben geslopen",
+    "levels": []
+  },
+  {
+    "id": "sluiten",
+    "infinitive": "sluiten",
+    "pastSingular": "sloot",
+    "pastPlural": "sloten",
+    "pastParticiple": "gesloten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gesloten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "smelten",
+    "infinitive": "smelten",
+    "pastSingular": "smolt",
+    "pastPlural": "smolten",
+    "pastParticiple": "gesmolten",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gesmolten",
+    "levels": []
+  },
+  {
+    "id": "smijten",
+    "infinitive": "smijten",
+    "pastSingular": "smeet",
+    "pastPlural": "smeten",
+    "pastParticiple": "gesmeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gesmeten",
+    "levels": []
+  },
+  {
+    "id": "snijden",
+    "infinitive": "snijden",
+    "pastSingular": "sneed",
+    "pastPlural": "sneden",
+    "pastParticiple": "gesneden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gesneden",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "snuiten",
+    "infinitive": "snuiten",
+    "pastSingular": "snoot",
+    "pastPlural": "snoten",
+    "pastParticiple": "gesnoten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gesnoten",
+    "levels": []
+  },
+  {
+    "id": "snuiven",
+    "infinitive": "snuiven",
+    "pastSingular": "snoof",
+    "pastPlural": "snoven",
+    "pastParticiple": "gesnoven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gesnoven",
+    "levels": []
+  },
+  {
+    "id": "spannen",
+    "infinitive": "spannen",
+    "pastSingular": "spande",
+    "pastPlural": "spanden",
+    "pastParticiple": "gespannen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gespannen",
+    "levels": []
+  },
+  {
+    "id": "splijten",
+    "infinitive": "splijten",
+    "pastSingular": "spleet",
+    "pastPlural": "spleten",
+    "pastParticiple": "gespleten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gespleten",
+    "levels": []
+  },
+  {
+    "id": "spreken",
+    "infinitive": "spreken",
+    "pastSingular": "sprak",
+    "pastPlural": "spraken",
+    "pastParticiple": "gesproken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gesproken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "springen",
+    "infinitive": "springen",
+    "pastSingular": "sprong",
+    "pastPlural": "sprongen",
+    "pastParticiple": "gesprongen",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gesprongen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "spuiten",
+    "infinitive": "spuiten",
+    "pastSingular": "spoot",
+    "pastPlural": "spoten",
+    "pastParticiple": "gespoten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gespoten",
+    "levels": []
+  },
+  {
+    "id": "staan",
+    "infinitive": "staan",
+    "pastSingular": "stond",
+    "pastPlural": "stonden",
+    "pastParticiple": "gestaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gestaan",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "steken",
+    "infinitive": "steken",
+    "pastSingular": "stak",
+    "pastPlural": "staken",
+    "pastParticiple": "gestoken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gestoken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "stelen",
+    "infinitive": "stelen",
+    "pastSingular": "stal",
+    "pastPlural": "stalen",
+    "pastParticiple": "gestolen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gestolen",
+    "levels": []
+  },
+  {
+    "id": "sterven",
+    "infinitive": "sterven",
+    "pastSingular": "stierf",
+    "pastPlural": "stierven",
+    "pastParticiple": "gestorven",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gestorven",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "stijgen",
+    "infinitive": "stijgen",
+    "pastSingular": "steeg",
+    "pastPlural": "stegen",
+    "pastParticiple": "gestegen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gestegen",
+    "levels": []
+  },
+  {
+    "id": "stinken",
+    "infinitive": "stinken",
+    "pastSingular": "stonk",
+    "pastPlural": "stonken",
+    "pastParticiple": "gestonken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gestonken",
+    "levels": []
+  },
+  {
+    "id": "stoten",
+    "infinitive": "stoten",
+    "pastSingular": "stootte",
+    "pastPlural": "stootten",
+    "pastParticiple": "gestoten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gestoten",
+    "levels": []
+  },
+  {
+    "id": "strijden",
+    "infinitive": "strijden",
+    "pastSingular": "streed",
+    "pastPlural": "streden",
+    "pastParticiple": "gestreden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gestreden",
+    "levels": []
+  },
+  {
+    "id": "strijken",
+    "infinitive": "strijken",
+    "pastSingular": "streek",
+    "pastPlural": "streken",
+    "pastParticiple": "gestreken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gestreken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "stuiven",
+    "infinitive": "stuiven",
+    "pastSingular": "stoof",
+    "pastPlural": "stoven",
+    "pastParticiple": "gestoven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gestoven",
+    "levels": []
+  },
+  {
+    "id": "tegenvallen",
+    "infinitive": "tegenvallen",
+    "pastSingular": "viel tegen",
+    "pastPlural": "vielen tegen",
+    "pastParticiple": "tegengevallen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben tegengevallen",
+    "levels": []
+  },
+  {
+    "id": "terugkomen",
+    "infinitive": "terugkomen",
+    "pastSingular": "kwam terug",
+    "pastPlural": "kwamen terug",
+    "pastParticiple": "teruggekomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben teruggekomen",
+    "levels": []
+  },
+  {
+    "id": "thuiskomen",
+    "infinitive": "thuiskomen",
+    "pastSingular": "kwam thuis",
+    "pastPlural": "kwamen thuis",
+    "pastParticiple": "thuisgekomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben thuisgekomen",
+    "levels": []
+  },
+  {
+    "id": "toegeven",
+    "infinitive": "toegeven",
+    "pastSingular": "gaf toe",
+    "pastPlural": "gaven toe",
+    "pastParticiple": "toegegeven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb toegegeven",
+    "levels": []
+  },
+  {
+    "id": "toelaten",
+    "infinitive": "toelaten",
+    "pastSingular": "liet toe",
+    "pastPlural": "lieten toe",
+    "pastParticiple": "toegelaten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb toegelaten",
+    "levels": []
+  },
+  {
+    "id": "toenemen",
+    "infinitive": "toenemen",
+    "pastSingular": "nam toe",
+    "pastPlural": "namen toe",
+    "pastParticiple": "toegenomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben toegenomen",
+    "levels": []
+  },
+  {
+    "id": "treden",
+    "infinitive": "treden",
+    "pastSingular": "trad",
+    "pastPlural": "traden",
+    "pastParticiple": "getreden",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben getreden",
+    "levels": []
+  },
+  {
+    "id": "treffen",
+    "infinitive": "treffen",
+    "pastSingular": "trof",
+    "pastPlural": "troffen",
+    "pastParticiple": "getroffen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb getroffen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "trekken",
+    "infinitive": "trekken",
+    "pastSingular": "trok",
+    "pastPlural": "trokken",
+    "pastParticiple": "getrokken",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben getrokken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "uitdoen",
+    "infinitive": "uitdoen",
+    "pastSingular": "deed uit",
+    "pastPlural": "deden uit",
+    "pastParticiple": "uitgedaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb uitgedaan",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "uitgaan",
+    "infinitive": "uitgaan",
+    "pastSingular": "ging uit",
+    "pastPlural": "gingen uit",
+    "pastParticiple": "uitgegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben uitgegaan",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "uitgeven",
+    "infinitive": "uitgeven",
+    "pastSingular": "gaf uit",
+    "pastPlural": "gaven uit",
+    "pastParticiple": "uitgegeven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb uitgegeven",
+    "levels": []
+  },
+  {
+    "id": "uitkijken",
+    "infinitive": "uitkijken",
+    "pastSingular": "keek uit",
+    "pastPlural": "keken uit",
+    "pastParticiple": "uitgekeken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb uitgekeken",
+    "levels": []
+  },
+  {
+    "id": "uitkomen",
+    "infinitive": "uitkomen",
+    "pastSingular": "kwam uit",
+    "pastPlural": "kwamen uit",
+    "pastParticiple": "uitgekomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben uitgekomen",
+    "levels": []
+  },
+  {
+    "id": "uitspreken",
+    "infinitive": "uitspreken",
+    "pastSingular": "sprak uit",
+    "pastPlural": "spraken uit",
+    "pastParticiple": "uitgesproken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb uitgesproken",
+    "levels": []
+  },
+  {
+    "id": "uitsteken",
+    "infinitive": "uitsteken",
+    "pastSingular": "stak uit",
+    "pastPlural": "staken uit",
+    "pastParticiple": "uitgestoken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb uitgestoken",
+    "levels": []
+  },
+  {
+    "id": "uittrekken",
+    "infinitive": "uittrekken",
+    "pastSingular": "trok uit",
+    "pastPlural": "trokken uit",
+    "pastParticiple": "uitgetrokken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb uitgetrokken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "uitzien",
+    "infinitive": "uitzien",
+    "pastSingular": "zag uit",
+    "pastPlural": "zagen uit",
+    "pastParticiple": "uitgezien",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb uitgezien",
+    "levels": []
+  },
+  {
+    "id": "uitzoeken",
+    "infinitive": "uitzoeken",
+    "pastSingular": "zocht uit",
+    "pastPlural": "zochten uit",
+    "pastParticiple": "uitgezocht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb uitgezocht",
+    "levels": []
+  },
+  {
+    "id": "vallen",
+    "infinitive": "vallen",
+    "pastSingular": "viel",
+    "pastPlural": "vielen",
+    "pastParticiple": "gevallen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gevallen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "vangen",
+    "infinitive": "vangen",
+    "pastSingular": "ving",
+    "pastPlural": "vingen",
+    "pastParticiple": "gevangen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gevangen",
+    "levels": []
+  },
+  {
+    "id": "varen",
+    "infinitive": "varen",
+    "pastSingular": "voer",
+    "pastPlural": "voeren",
+    "pastParticiple": "gevaren",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gevaren",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "vechten",
+    "infinitive": "vechten",
+    "pastSingular": "vocht",
+    "pastPlural": "vochten",
+    "pastParticiple": "gevochten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gevochten",
+    "levels": []
+  },
+  {
+    "id": "verbergen",
+    "infinitive": "verbergen",
+    "pastSingular": "verborg",
+    "pastPlural": "verborgen",
+    "pastParticiple": "verborgen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verborgen",
+    "levels": []
+  },
+  {
+    "id": "verbieden",
+    "infinitive": "verbieden",
+    "pastSingular": "verbood",
+    "pastPlural": "verboden",
+    "pastParticiple": "verboden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verboden",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "verbinden",
+    "infinitive": "verbinden",
+    "pastSingular": "verbond",
+    "pastPlural": "verbonden",
+    "pastParticiple": "verbonden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verbonden",
+    "levels": []
+  },
+  {
+    "id": "verdwijnen",
+    "infinitive": "verdwijnen",
+    "pastSingular": "verdween",
+    "pastPlural": "verdwenen",
+    "pastParticiple": "verdwenen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben verdwenen",
+    "levels": []
+  },
+  {
+    "id": "vergelijken",
+    "infinitive": "vergelijken",
+    "pastSingular": "vergeleek",
+    "pastPlural": "vergeleken",
+    "pastParticiple": "vergeleken",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb vergeleken",
+    "levels": []
+  },
+  {
+    "id": "vergeten",
+    "infinitive": "vergeten",
+    "pastSingular": "vergat",
+    "pastPlural": "vergaten",
+    "pastParticiple": "vergeten",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben vergeten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "verkiezen",
+    "infinitive": "verkiezen",
+    "pastSingular": "verkoos",
+    "pastPlural": "verkozen",
+    "pastParticiple": "verkozen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verkozen",
+    "levels": []
+  },
+  {
+    "id": "verkopen",
+    "infinitive": "verkopen",
+    "pastSingular": "verkocht",
+    "pastPlural": "verkochten",
+    "pastParticiple": "verkocht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verkocht",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "verkrijgen",
+    "infinitive": "verkrijgen",
+    "pastSingular": "verkreeg",
+    "pastPlural": "verkregen",
+    "pastParticiple": "verkregen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verkregen",
+    "levels": []
+  },
+  {
+    "id": "verlaten",
+    "infinitive": "verlaten",
+    "pastSingular": "verliet",
+    "pastPlural": "verlieten",
+    "pastParticiple": "verlaten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verlaten",
+    "levels": []
+  },
+  {
+    "id": "verliezen",
+    "infinitive": "verliezen",
+    "pastSingular": "verloor",
+    "pastPlural": "verloren",
+    "pastParticiple": "verloren",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verloren",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "vermijden",
+    "infinitive": "vermijden",
+    "pastSingular": "vermeed",
+    "pastPlural": "vermeden",
+    "pastParticiple": "vermeden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb vermeden",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "vernemen",
+    "infinitive": "vernemen",
+    "pastSingular": "vernam",
+    "pastPlural": "vernamen",
+    "pastParticiple": "vernomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb vernomen",
+    "levels": []
+  },
+  {
+    "id": "verschijnen",
+    "infinitive": "verschijnen",
+    "pastSingular": "verscheen",
+    "pastPlural": "verschenen",
+    "pastParticiple": "verschenen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben verschenen",
+    "levels": []
+  },
+  {
+    "id": "verslijten",
+    "infinitive": "verslijten",
+    "pastSingular": "versleet",
+    "pastPlural": "versleten",
+    "pastParticiple": "versleten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb versleten",
+    "levels": []
+  },
+  {
+    "id": "verslinden",
+    "infinitive": "verslinden",
+    "pastSingular": "verslond",
+    "pastPlural": "verslonden",
+    "pastParticiple": "verslonden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verslonden",
+    "levels": []
+  },
+  {
+    "id": "verstaan",
+    "infinitive": "verstaan",
+    "pastSingular": "verstond",
+    "pastPlural": "verstonden",
+    "pastParticiple": "verstaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verstaan",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "vertrekken",
+    "infinitive": "vertrekken",
+    "pastSingular": "vertrok",
+    "pastPlural": "vertrokken",
+    "pastParticiple": "vertrokken",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben vertrokken",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "vervangen",
+    "infinitive": "vervangen",
+    "pastSingular": "verving",
+    "pastPlural": "vervingen",
+    "pastParticiple": "vervangen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb vervangen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "verzinnen",
+    "infinitive": "verzinnen",
+    "pastSingular": "verzon",
+    "pastPlural": "verzonnen",
+    "pastParticiple": "verzonnen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb verzonnen",
+    "levels": []
+  },
+  {
+    "id": "vinden",
+    "infinitive": "vinden",
+    "pastSingular": "vond",
+    "pastPlural": "vonden",
+    "pastParticiple": "gevonden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gevonden",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "vliegen",
+    "infinitive": "vliegen",
+    "pastSingular": "vloog",
+    "pastPlural": "vlogen",
+    "pastParticiple": "gevlogen",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gevlogen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "voldoen",
+    "infinitive": "voldóen",
+    "hint": "tevredenstellen; betalen",
+    "pastSingular": "voldeed",
+    "pastPlural": "voldeden",
+    "pastParticiple": "voldaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb voldaan",
+    "levels": []
+  },
+  {
+    "id": "voldoen-vol",
+    "infinitive": "voldoen",
+    "hint": "vol maken",
+    "pastSingular": "deed vol",
+    "pastPlural": "deden vol",
+    "pastParticiple": "volgedaan",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb volgedaan",
+    "levels": []
+  },
+  {
+    "id": "voorkomen-verhinderen",
+    "infinitive": "voorkomen",
+    "hint": "verhinderen",
+    "pastSingular": "voorkwam",
+    "pastPlural": "voorkwamen",
+    "pastParticiple": "voorkomen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb voorkomen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "voorkomen-gebeuren",
+    "infinitive": "vóórkomen",
+    "hint": "gebeuren, bestaan",
+    "pastSingular": "kwam voor",
+    "pastPlural": "kwamen voor",
+    "pastParticiple": "voorgekomen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben voorgekomen",
+    "levels": []
+  },
+  {
+    "id": "voorzien",
+    "infinitive": "voorzien",
+    "pastSingular": "voorzag",
+    "pastPlural": "voorzagen",
+    "pastParticiple": "voorzien",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb voorzien",
+    "levels": []
+  },
+  {
+    "id": "vragen",
+    "infinitive": "vragen",
+    "pastSingular": "vroeg",
+    "pastPlural": "vroegen",
+    "pastParticiple": "gevraagd",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gevraagd",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "vriezen",
+    "infinitive": "vriezen",
+    "pastSingular": "vroor/vroos",
+    "pastPlural": "vroren/vrozen",
+    "pastParticiple": "gevroren/gevrozen",
+    "auxiliary": "both",
+    "perfectTense": "het heeft/is gevroren",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "wassen",
+    "infinitive": "wassen",
+    "pastSingular": "waste",
+    "pastPlural": "wasten",
+    "pastParticiple": "gewassen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gewassen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "wegen",
+    "infinitive": "wegen",
+    "pastSingular": "woog",
+    "pastPlural": "wogen",
+    "pastParticiple": "gewogen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gewogen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "weggaan",
+    "infinitive": "weggaan",
+    "pastSingular": "ging weg",
+    "pastPlural": "gingen weg",
+    "pastParticiple": "weggegaan",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben weggegaan",
+    "levels": []
+  },
+  {
+    "id": "werpen",
+    "infinitive": "werpen",
+    "pastSingular": "wierp",
+    "pastPlural": "wierpen",
+    "pastParticiple": "geworpen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geworpen",
+    "levels": []
+  },
+  {
+    "id": "weten",
+    "infinitive": "weten",
+    "pastSingular": "wist",
+    "pastPlural": "wisten",
+    "pastParticiple": "geweten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geweten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "weven",
+    "infinitive": "weven",
+    "pastSingular": "weefde",
+    "pastPlural": "weefden",
+    "pastParticiple": "geweven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb geweven",
+    "levels": []
+  },
+  {
+    "id": "wezen",
+    "infinitive": "wezen",
+    "hint": "= zijn",
+    "pastSingular": "was",
+    "pastPlural": "waren",
+    "pastParticiple": "geweest",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben geweest",
+    "levels": []
+  },
+  {
+    "id": "wijzen",
+    "infinitive": "wijzen",
+    "pastSingular": "wees",
+    "pastPlural": "wezen",
+    "pastParticiple": "gewezen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gewezen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "willen",
+    "infinitive": "willen",
+    "pastSingular": "wilde/wou",
+    "pastPlural": "wilden",
+    "pastParticiple": "gewild",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gewild",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "winden",
+    "infinitive": "winden",
+    "pastSingular": "wond",
+    "pastPlural": "wonden",
+    "pastParticiple": "gewonden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gewonden",
+    "levels": []
+  },
+  {
+    "id": "winnen",
+    "infinitive": "winnen",
+    "pastSingular": "won",
+    "pastPlural": "wonnen",
+    "pastParticiple": "gewonnen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gewonnen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "worden",
+    "infinitive": "worden",
+    "pastSingular": "werd",
+    "pastPlural": "werden",
+    "pastParticiple": "geworden",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben geworden",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "wrijven",
+    "infinitive": "wrijven",
+    "pastSingular": "wreef",
+    "pastPlural": "wreven",
+    "pastParticiple": "gewreven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gewreven",
+    "levels": []
+  },
+  {
+    "id": "wringen",
+    "infinitive": "wringen",
+    "pastSingular": "wrong",
+    "pastPlural": "wrongen",
+    "pastParticiple": "gewrongen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gewrongen",
+    "levels": []
+  },
+  {
+    "id": "zeggen",
+    "infinitive": "zeggen",
+    "pastSingular": "zei/zegde",
+    "pastPlural": "zeiden/zegden",
+    "pastParticiple": "gezegd",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezegd",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "zenden",
+    "infinitive": "zenden",
+    "pastSingular": "zond",
+    "pastPlural": "zonden",
+    "pastParticiple": "gezonden",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezonden",
+    "levels": []
+  },
+  {
+    "id": "zien",
+    "infinitive": "zien",
+    "pastSingular": "zag",
+    "pastPlural": "zagen",
+    "pastParticiple": "gezien",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezien",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "zijn",
+    "infinitive": "zijn",
+    "pastSingular": "was",
+    "pastPlural": "waren",
+    "pastParticiple": "geweest",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben geweest",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "zingen",
+    "infinitive": "zingen",
+    "pastSingular": "zong",
+    "pastPlural": "zongen",
+    "pastParticiple": "gezongen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezongen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "zinken",
+    "infinitive": "zinken",
+    "pastSingular": "zonk",
+    "pastPlural": "zonken",
+    "pastParticiple": "gezonken",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gezonken",
+    "levels": []
+  },
+  {
+    "id": "zitten",
+    "infinitive": "zitten",
+    "pastSingular": "zat",
+    "pastPlural": "zaten",
+    "pastParticiple": "gezeten",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezeten",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "zoeken",
+    "infinitive": "zoeken",
+    "pastSingular": "zocht",
+    "pastPlural": "zochten",
+    "pastParticiple": "gezocht",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezocht",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "zuigen",
+    "infinitive": "zuigen",
+    "pastSingular": "zoog",
+    "pastPlural": "zogen",
+    "pastParticiple": "gezogen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezogen",
+    "levels": []
+  },
+  {
+    "id": "zullen",
+    "infinitive": "zullen",
+    "pastSingular": "zou",
+    "pastPlural": "zouden",
+    "pastParticiple": "",
+    "auxiliary": null,
+    "perfectTense": "",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "zwellen",
+    "infinitive": "zwellen",
+    "pastSingular": "zwol",
+    "pastPlural": "zwollen",
+    "pastParticiple": "gezwollen",
+    "auxiliary": "zijn",
+    "perfectTense": "ik ben gezwollen",
+    "levels": []
+  },
+  {
+    "id": "zwemmen",
+    "infinitive": "zwemmen",
+    "pastSingular": "zwom",
+    "pastPlural": "zwommen",
+    "pastParticiple": "gezwommen",
+    "auxiliary": "both",
+    "perfectTense": "ik heb/ben gezwommen",
+    "levels": [
+      "B1"
+    ]
+  },
+  {
+    "id": "zweren-eed",
+    "infinitive": "zweren",
+    "hint": "een eed afleggen",
+    "pastSingular": "zwoer",
+    "pastPlural": "zwoeren",
+    "pastParticiple": "gezworen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezworen",
+    "levels": []
+  },
+  {
+    "id": "zweren-etteren",
+    "infinitive": "zweren",
+    "hint": "etteren (van een wond)",
+    "pastSingular": "zwoor/zweerde",
+    "pastPlural": "zworen/zweerden",
+    "pastParticiple": "gezworen",
+    "auxiliary": "both",
+    "perfectTense": "het heeft/is gezworen",
+    "levels": []
+  },
+  {
+    "id": "zwerven",
+    "infinitive": "zwerven",
+    "pastSingular": "zwierf",
+    "pastPlural": "zwierven",
+    "pastParticiple": "gezworven",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezworven",
+    "levels": []
+  },
+  {
+    "id": "zwijgen",
+    "infinitive": "zwijgen",
+    "pastSingular": "zweeg",
+    "pastPlural": "zwegen",
+    "pastParticiple": "gezwegen",
+    "auxiliary": "hebben",
+    "perfectTense": "ik heb gezwegen",
+    "levels": []
+  }
+]
