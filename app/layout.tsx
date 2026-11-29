@@ -49,9 +49,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/privacy" className="hover:text-foreground hover:underline">
                 Privacy
               </Link>
-              <a href={`mailto:${SITE.contactEmail}`} className="hover:text-foreground hover:underline">
-                Contact
-              </a>
+              <Link href="/voorwaarden" className="hover:text-foreground hover:underline">
+                Voorwaarden
+              </Link>
+              <Link href="/hulp" className="hover:text-foreground hover:underline">
+                Hulp en contact
+              </Link>
             </div>
           </footer>
           <Toaster position="top-center" />
