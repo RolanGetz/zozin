@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "be.zozin/zozin",
+  "title": "ZoZin",
+  "description": "Interactive trainer for Dutch strong verbs: past tense, past participle and hebben/zijn.",
+  "websiteUrl": "https://zozin.be/chat",
+  "repository": {
+    "url": "https://github.com/RolanGetz/zozin",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://zozin.be/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zozin.be/api/mcp"
+    }
+  ]
+}

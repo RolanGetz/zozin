@@ -114,3 +114,14 @@ widget/                     trainer widget (React, Vite)
 pnpm dev
 npx @modelcontextprotocol/inspector   # connect to http://localhost:3000/api/mcp (Streamable HTTP)
 ```
+
+## Official MCP Registry
+
+The server is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `be.zozin/zozin`;
+directories such as Glama read it from there. The listing is `server.json` in the repository root.
+
+- The `be.zozin` namespace is proven by HTTP: `public/.well-known/mcp-registry-auth` holds the Ed25519
+  public key. The private key is kept outside the repository by the maintainer.
+- To publish a new version: bump `version` in `server.json`, then
+  `mcp-publisher login http --domain zozin.be --private-key <hex>` and `mcp-publisher publish`.
+- Do not change the remote URL `https://zozin.be/api/mcp`: connectors and directories point to it.
