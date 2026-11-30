@@ -31,7 +31,7 @@ export default function TermsPage() {
           </li>
           <li>
             De broncode is open source onder de{" "}
-            <a href="https://github.com/RolanGetz/zozin/blob/main/LICENSE">MIT-licentie</a>.
+            <a href={`${SITE.repoUrl}/blob/main/LICENSE`}>MIT-licentie</a>.
           </li>
           <li>
             We kunnen {SITE.name} op elk moment aanpassen of stoppen. Hoe we met gegevens omgaan staat in het{" "}
@@ -58,7 +58,7 @@ export default function TermsPage() {
           </li>
           <li>
             The source code is open source under the{" "}
-            <a href="https://github.com/RolanGetz/zozin/blob/main/LICENSE">MIT licence</a>.
+            <a href={`${SITE.repoUrl}/blob/main/LICENSE`}>MIT licence</a>.
           </li>
           <li>
             We may change or discontinue {SITE.name} at any time. How we handle data is described in the{" "}

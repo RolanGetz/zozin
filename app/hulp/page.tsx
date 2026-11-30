@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: "Hulp en contact voor ZoZin, op de website en in ChatGPT en Claude. Support in English included.",
 }
 
-const ISSUES = "https://github.com/RolanGetz/zozin/issues"
+const ISSUES = `${SITE.repoUrl}/issues`
 
 function Mail() {
   return <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>

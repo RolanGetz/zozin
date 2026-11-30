@@ -5,5 +5,7 @@ export const SITE = {
   url: "https://zozin.be",
   /** Support and privacy contact (Zimbra mailbox at OVH). */
   contactEmail: "hello@zozin.be",
+  /** Public source code. */
+  repoUrl: "https://github.com/RolanGetz/zozin",
   privacyUpdated: "2026-11-29",
 } as const
