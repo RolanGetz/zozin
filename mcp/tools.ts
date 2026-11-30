@@ -25,7 +25,7 @@ export const startPracticeInput = z.object({
     .max(MAX_PRACTICE)
     .optional()
     .describe("Practise exactly these verb ids (e.g. from list_verbs); overrides level and count"),
-  order: z.enum(["random", "alphabetical"]).default("random"),
+  order: z.enum(["random", "alphabetical"]).default("random").describe("Order of the verbs: random or alphabetical"),
 })
 
 export const checkAnswerInput = z.object({
@@ -45,7 +45,7 @@ export const getVerbInput = z.object({
 export const listVerbsInput = z.object({
   level: levelSchema.default("all"),
   query: z.string().max(60).optional().describe("Filter by any form or meaning, accent-insensitive"),
-  limit: z.number().int().min(1).max(300).default(100),
+  limit: z.number().int().min(1).max(300).default(100).describe("Maximum number of verbs to return"),
 })
 
 export type StartPracticeInput = z.input<typeof startPracticeInput>

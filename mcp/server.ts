@@ -104,7 +104,7 @@ export function registerTools(server: McpServer): void {
     {
       title: "Check the user's answer",
       description:
-        "Checks the user's past tense singular/plural, past participle and auxiliary for one verb. Returns per-form correctness, all accepted spellings and the perfect tense. Alternatives separated by '/' are all accepted; for verbs that take both auxiliaries, choosing one is correct but 'partial'. Call it only with the user's own answer.",
+        "Checks the user's past tense singular/plural, past participle and auxiliary for one verb. Returns per-form correctness, all accepted spellings and the perfect tense. Alternatives separated by '/' are all accepted; for verbs that take both auxiliaries, choosing one is correct but 'partial'.",
       inputSchema: checkAnswerInput,
       outputSchema: checkAnswerOutput,
       annotations: READ_ONLY,
