@@ -3,6 +3,7 @@
 import { X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Progress } from "@/components/ui/progress"
+import { Toaster } from "@/components/ui/sonner"
 import { currentVerb } from "@/core/session"
 import { useHydrated } from "@/lib/use-hydrated"
 import { SessionSummary } from "./session-summary"
@@ -12,7 +13,14 @@ import { VerbSelector } from "./verb-selector"
 
 export function Trainer() {
   // Saved selection lives in localStorage, so wait for the client before rendering.
-  return useHydrated() ? <TrainerScreen /> : <div className="mx-auto h-96 max-w-2xl animate-pulse rounded-xl bg-muted/40" />
+  const screen = useHydrated() ? <TrainerScreen /> : <div className="mx-auto h-96 max-w-2xl animate-pulse rounded-xl bg-muted/40" />
+  return (
+    <>
+      {screen}
+      {/* Only the trainer shows toasts, so other pages don't load sonner. */}
+      <Toaster position="top-center" />
+    </>
+  )
 }
 
 function TrainerScreen() {
