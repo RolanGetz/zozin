@@ -5,6 +5,7 @@ import {
   markedForms,
   neighbourPages,
   pagePattern,
+  pagesWithPattern,
   similarPages,
   verbSlug,
   vowelChanges,
@@ -129,6 +130,11 @@ describe("similarPages and neighbourPages", () => {
     expect(pagePattern(page("zwemmen"))).toBe("e – o – o")
     // treffen and trekken: both not B1 and equally long, so alphabetical.
     expect(similarPages(page("zwemmen"), pages).map(p => p.slug)).toEqual(["melken", "treffen", "trekken", "uittrekken"])
+  })
+
+  it("finds pages by a verb's own pattern, without the excluded page, up to the limit", () => {
+    expect(pagesWithPattern("e – o – o", pages, "melken", 2).map(p => p.slug)).toEqual(["treffen", "trekken"])
+    expect(pagesWithPattern("x – y – z", pages, "zwemmen")).toEqual([])
   })
 
   it("has no similar pages without a vowel change", () => {

@@ -8,6 +8,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
+import { VowelChange } from "@/components/vowel-change"
 import {
   alternatives,
   initialAuxiliary,
@@ -16,9 +17,10 @@ import {
   type Answers,
   type CheckResult,
 } from "@/core/answer"
-import { isB1, type AuxiliaryChoice, type Verb, type VerbForm } from "@/core/verb"
+import { isB1, VERB_FORMS, type AuxiliaryChoice, type Verb, type VerbForm } from "@/core/verb"
 import { formatForm } from "@/lib/format"
 import { cn } from "@/lib/utils"
+import { vowelHint } from "./vowel-hint"
 
 const FIELDS: { form: VerbForm; label: string }[] = [
   { form: "pastSingular", label: "Verleden tijd enkelvoud" },
@@ -50,6 +52,8 @@ export function VerbCard({ verb, result, onCheck, onNext, onSkip }: Props) {
   const nextButton = useRef<HTMLButtonElement>(null)
   const auxGroup = useRef<HTMLDivElement>(null)
   const checked = result !== null
+  // Only after a wrong form: the vowel change is what most mistakes with strong verbs are about.
+  const hint = result && VERB_FORMS.some(form => !result.forms[form].correct) ? vowelHint(verb) : null
   const auxOptions = verb.auxiliary === null ? [{ value: "none" as const, label: "zonder" }] : AUX_OPTIONS
 
   useEffect(() => {
@@ -220,10 +224,25 @@ export function VerbCard({ verb, result, onCheck, onNext, onSkip }: Props) {
               className={cn("rounded-lg border p-4", result.perfect ? "border-success/40 bg-success/5" : "bg-muted/50")}
               role="status"
             >
-              <p className="text-xs text-muted-foreground">Voltooid tegenwoordige tijd</p>
+              <p className="text-xs text-muted-foreground">Perfectum</p>
               <p className="text-xl font-semibold" lang="nl">
                 {verb.perfectTense || "— (zullen heeft geen voltooide tijd)"}
               </p>
+              {hint && (
+                <div className="mt-3 space-y-0.5 border-t pt-3">
+                  <p className="text-xs text-muted-foreground">
+                    {hint.changes ? "Klinkerwisseling" : "De klinker blijft hetzelfde"}
+                  </p>
+                  <p className="text-lg">
+                    <VowelChange forms={hint.forms} />
+                  </p>
+                  {hint.similar.length > 0 && (
+                    <p className="text-sm text-muted-foreground" lang="nl">
+                      Net zo: {hint.similar.join(", ")}
+                    </p>
+                  )}
+                </div>
+              )}
             </div>
           )}
         </CardContent>
