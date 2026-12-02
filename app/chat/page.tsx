@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "In ChatGPT en Claude",
   description:
     "Oefen sterke werkwoorden direct in ChatGPT of Claude met de interactieve ZoZin-trainer. Practise Dutch strong verbs inside ChatGPT and Claude.",
+  alternates: { canonical: "/chat" },
 }
 
 const CONNECTOR_URL = `${SITE.url}/api/mcp`

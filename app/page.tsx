@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRight, Dumbbell, ListChecks, Smartphone } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -6,6 +7,9 @@ import { isB1 } from "@/core/verb"
 import { verbs } from "@/data/verb-repository"
 
 const b1Count = verbs.filter(isB1).length
+
+// Title and description come from the root layout.
+export const metadata: Metadata = { alternates: { canonical: "/" } }
 
 export default function Home() {
   return (

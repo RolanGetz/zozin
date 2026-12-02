@@ -1,0 +1,25 @@
+# ZoZin
+
+> Free trainer for Dutch strong (irregular) verbs for learners of Dutch as a second language (NT2, A2–B2): past tense singular and plural, past participle and the auxiliary of the perfect tense (hebben, zijn or both). 282 verbs, 99 of them at B1 level. No account, no ads, open source (MIT).
+
+The website is in Dutch. The same trainer works inside ChatGPT and Claude as an MCP App.
+
+## Website
+
+- [Oefenen](https://zozin.be/oefenen): interactive trainer, answers checked instantly, mistakes come back later
+- [Lijst](https://zozin.be/lijst): all strong verbs with past tense, past participle and hebben/zijn
+- [In ChatGPT en Claude](https://zozin.be/chat): how to add ZoZin to ChatGPT or Claude (Dutch and English)
+- [Hulp en contact](https://zozin.be/hulp): FAQ and support, hello@zozin.be
+
+## MCP server
+
+- Endpoint: https://zozin.be/api/mcp (Streamable HTTP, no authentication, read-only)
+- Tools: start_practice (opens the trainer), get_verb (all forms of a verb), check_answer, list_verbs
+- Official MCP Registry: be.zozin/zozin
+- Glama: https://glama.ai/mcp/connectors/be.zozin/zozin
+
+## Optional
+
+- [Source code](https://github.com/RolanGetz/zozin)
+- [Privacy](https://zozin.be/privacy)
+- [Voorwaarden](https://zozin.be/voorwaarden)

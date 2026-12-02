@@ -6,6 +6,7 @@ import { SITE } from "@/lib/site"
 export const metadata: Metadata = {
   title: "Voorwaarden",
   description: "Gebruiksvoorwaarden van ZoZin. Terms of use in English included.",
+  alternates: { canonical: "/voorwaarden" },
 }
 
 export default function TermsPage() {
