@@ -7,5 +7,7 @@ export const SITE = {
   contactEmail: "hello@zozin.be",
   /** Public source code. */
   repoUrl: "https://github.com/RolanGetz/zozin",
+  /** Listing of the MCP server on Glama (synced from the official MCP Registry). */
+  glamaUrl: "https://glama.ai/mcp/connectors/be.zozin/zozin",
   privacyUpdated: "2026-11-29",
 } as const
