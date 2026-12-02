@@ -6,6 +6,7 @@ import { SITE } from "@/lib/site"
 export const metadata: Metadata = {
   title: "Hulp",
   description: "Hulp en contact voor ZoZin, op de website en in ChatGPT en Claude. Support in English included.",
+  alternates: { canonical: "/hulp" },
 }
 
 const ISSUES = `${SITE.repoUrl}/issues`

@@ -1,9 +1,9 @@
 // Source of /sw.js. Served by app/sw.js/route.ts so every deploy gets a fresh cache name
 // and installed apps drop stale pages automatically.
-export function serviceWorkerSource(version: string): string {
+export function serviceWorkerSource(version: string, pages: readonly string[]): string {
   return `// ZoZin service worker: offline support for the trainer and the list.
 const CACHE = "zo-zin-${JSON.stringify(version).slice(1, -1)}"
-const PAGES = ["/", "/oefenen", "/lijst", "/chat", "/privacy", "/voorwaarden", "/hulp"]
+const PAGES = ${JSON.stringify(pages)}
 
 self.addEventListener("install", event => {
   event.waitUntil(

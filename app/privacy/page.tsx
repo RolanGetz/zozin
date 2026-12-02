@@ -6,6 +6,7 @@ import { SITE } from "@/lib/site"
 export const metadata: Metadata = {
   title: "Privacy",
   description: "Welke gegevens ZoZin verwerkt (bijna niets) en hoe. Privacy policy in English included.",
+  alternates: { canonical: "/privacy" },
 }
 
 function Contact() {
