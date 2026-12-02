@@ -21,6 +21,8 @@ export function SiteHeader() {
       <div className="mx-auto flex h-14 w-full max-w-4xl items-center gap-1 px-4">
         <Link
           href="/"
+          // On mobile only the icon is visible, so the link needs its own name for screen readers.
+          aria-label="ZoZin, startpagina"
           className="mr-3 flex items-center gap-2 font-semibold tracking-tight"
         >
           <Image
