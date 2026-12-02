@@ -8,6 +8,7 @@ The website is in Dutch. The same trainer works inside ChatGPT and Claude as an 
 
 - [Oefenen](https://zozin.be/oefenen): interactive trainer, answers checked instantly, mistakes come back later
 - [Lijst](https://zozin.be/lijst): all strong verbs with past tense, past participle and hebben/zijn
+- [Werkwoord pages](https://zozin.be/werkwoord/zwemmen): one page per verb at `https://zozin.be/werkwoord/<infinitive>` (277 pages, e.g. /werkwoord/zwemmen, /werkwoord/rijden): imperfectum (singular and plural), voltooid deelwoord, perfectum with hebben or zijn, and verbs with the same vowel change (zwemmen – zwom – gezwommen like trekken – trok – getrokken). Homonyms such as zweren share one page
 - [In ChatGPT en Claude](https://zozin.be/chat): how to add ZoZin to ChatGPT or Claude (Dutch and English)
 - [Hulp en contact](https://zozin.be/hulp): FAQ and support, hello@zozin.be
 

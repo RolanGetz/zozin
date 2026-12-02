@@ -10,6 +10,7 @@ import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { cn } from "@/lib/utils"
 import { verbSearchText, searchKey } from "@/core/search"
 import { expectedAuxiliary, isB1, type Verb } from "@/core/verb"
+import { verbSlug } from "@/core/verb-page"
 import { verbs } from "@/data/verb-repository"
 import { AUXILIARY_LABELS, formatForm, formatPast, pluralize } from "@/lib/format"
 
@@ -151,7 +152,14 @@ export function VerbList() {
               return (
                 <tr key={verb.id} className="align-middle transition-colors hover:bg-muted/40 print:break-inside-avoid">
                   <td className="px-3 py-2.5 font-semibold break-words sm:px-4">
-                    {verb.infinitive}
+                    {/* No prefetch: the list has 282 links and most visitors open one or none. */}
+                    <Link
+                      href={`/werkwoord/${verbSlug(verb.infinitive)}`}
+                      prefetch={false}
+                      className="underline-offset-4 hover:text-primary hover:underline"
+                    >
+                      {verb.infinitive}
+                    </Link>
                     {verb.hint && (
                       <span className="block text-xs font-normal text-muted-foreground italic">{verb.hint}</span>
                     )}
