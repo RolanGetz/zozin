@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next"
 import { Geist } from "next/font/google"
 import { ThemeProvider } from "next-themes"
-import Link from "next/link"
 import { Analytics } from "@vercel/analytics/next"
 import { SITE } from "@/lib/site"
 import { SiteHeader } from "@/components/site-header"
+import { SiteFooter } from "@/components/site-footer"
 import { ServiceWorker } from "@/components/service-worker"
 import { Toaster } from "@/components/ui/sonner"
 import "./globals.css"
@@ -40,23 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <SiteHeader />
           <main className="mx-auto w-full max-w-4xl flex-1 px-4 pt-6 pb-16 sm:pt-10">{children}</main>
-          <footer className="border-t print:hidden">
-            <div className="mx-auto flex w-full max-w-4xl flex-wrap items-center gap-x-4 gap-y-1 px-4 py-6 text-sm text-muted-foreground">
-              <span>© {SITE.name} · gratis en zonder account</span>
-              <Link href="/chat" className="hover:text-foreground hover:underline">
-                In ChatGPT en Claude
-              </Link>
-              <Link href="/privacy" className="hover:text-foreground hover:underline">
-                Privacy
-              </Link>
-              <Link href="/voorwaarden" className="hover:text-foreground hover:underline">
-                Voorwaarden
-              </Link>
-              <Link href="/hulp" className="hover:text-foreground hover:underline">
-                Hulp en contact
-              </Link>
-            </div>
-          </footer>
+          <SiteFooter />
           <Toaster position="top-center" />
         </ThemeProvider>
         <ServiceWorker />
