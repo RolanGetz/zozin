@@ -17,7 +17,8 @@
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.22 0.02 260);
 
-  --primary: oklch(0.6 0.19 40);
+  /* L 0.56 keeps WCAG AA contrast (≥ 4.5:1) both ways: white text on primary and primary text on the background. */
+  --primary: oklch(0.56 0.19 40);
   --primary-foreground: oklch(0.99 0.004 80);
   --secondary: oklch(0.96 0.008 80);
   --secondary-foreground: oklch(0.28 0.02 260);
@@ -31,7 +32,7 @@
 
   --border: oklch(0.91 0.008 80);
   --input: oklch(0.88 0.01 80);
-  --ring: oklch(0.6 0.19 40 / 55%);
+  --ring: oklch(0.56 0.19 40 / 55%);
 }
 
 .dark {
