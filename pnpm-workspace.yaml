@@ -6,3 +6,5 @@ minimumReleaseAgeExclude:
 overrides:
   # GHSA-68fv-2mgg-jv7q: transitive via next/postcss and @tailwindcss/node
   source-map-js: ^1.2.2
+  # GHSA-ghv9-86vm-4v8m: transitive via @modelcontextprotocol/client and eslint
+  cross-spawn: ^7.1.0
