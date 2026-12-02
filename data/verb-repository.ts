@@ -1,4 +1,5 @@
 import type { Auxiliary, Level, Verb } from "@/core/verb"
+import { buildVerbPages, type VerbPage } from "@/core/verb-page"
 import rawVerbs from "./verbs.json"
 
 const AUXILIARIES: readonly Auxiliary[] = ["hebben", "zijn", "both"]
@@ -66,4 +67,13 @@ export function getVerb(id: string): Verb | undefined {
 
 export function getVerbs(ids: Iterable<string>): Verb[] {
   return [...ids].map(getVerb).filter((v): v is Verb => v !== undefined)
+}
+
+/** One page per infinitive for /werkwoord/<slug>, alphabetical. */
+export const verbPages: readonly VerbPage[] = buildVerbPages(verbs)
+
+const pageBySlug = new Map(verbPages.map(p => [p.slug, p]))
+
+export function getVerbPage(slug: string): VerbPage | undefined {
+  return pageBySlug.get(slug)
 }

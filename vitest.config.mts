@@ -8,6 +8,14 @@ export default defineConfig({
   test: {
     // Unit tests cover framework-free code only, so plain Node is enough.
     environment: "node",
-    include: ["{core,data,infrastructure,lib,mcp,widget}/**/*.test.ts"],
+    include: ["{core,data,features,infrastructure,lib,mcp,widget}/**/*.test.ts"],
+    // `pnpm test:coverage`: the verb-page rules must stay fully covered (every line and branch).
+    coverage: {
+      provider: "v8",
+      // Terminal table only: no HTML report files to lint or commit.
+      reporter: ["text"],
+      include: ["core/verb-page.ts", "features/verb-page/verb-page-text.ts"],
+      thresholds: { 100: true },
+    },
   },
 })
