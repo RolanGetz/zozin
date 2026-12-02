@@ -6,7 +6,6 @@ import { SITE } from "@/lib/site"
 import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { ServiceWorker } from "@/components/service-worker"
-import { Toaster } from "@/components/ui/sonner"
 import "./globals.css"
 
 const geist = Geist({ subsets: ["latin"], display: "swap", variable: "--font-geist-sans" })
@@ -41,7 +40,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <SiteHeader />
           <main className="mx-auto w-full max-w-4xl flex-1 px-4 pt-6 pb-16 sm:pt-10">{children}</main>
           <SiteFooter />
-          <Toaster position="top-center" />
         </ThemeProvider>
         <ServiceWorker />
         <Analytics />
