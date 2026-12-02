@@ -2,6 +2,7 @@ import Link from "next/link"
 import { ArrowLeft, ArrowRight, Play } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
+import { VowelChange } from "@/components/vowel-change"
 import { isB1, type Verb } from "@/core/verb"
 import {
   markedForms,
@@ -9,7 +10,6 @@ import {
   pagePattern,
   similarPages,
   vowelChanges,
-  type MarkedWord,
   type VerbPage as Page,
 } from "@/core/verb-page"
 import { verbPages } from "@/data/verb-repository"
@@ -85,12 +85,7 @@ export function VerbPage({ page }: { page: Page }) {
         <section className="space-y-3">
           <h2 className="text-lg font-semibold">Werkwoorden die net zo veranderen</h2>
           <p className="text-lg">
-            {marked.map((word, index) => (
-              <span key={index}>
-                {index > 0 && <span className="text-muted-foreground"> → </span>}
-                <Marked word={word} />
-              </span>
-            ))}
+            <VowelChange forms={marked} />
           </p>
           <p className="text-sm text-muted-foreground">
             {pattern && vowelChanges(pattern)
@@ -164,17 +159,6 @@ function Meaning({ verb, withHeading }: { verb: Verb; withHeading: boolean }) {
         <p>{auxiliarySentence(verb)}</p>
       </div>
     </section>
-  )
-}
-
-/** A form with its changing vowel in the primary colour: zw<e>mmen. */
-function Marked({ word }: { word: MarkedWord }) {
-  return (
-    <span className="font-semibold">
-      {word.before}
-      <span className="text-primary">{word.vowel}</span>
-      {word.after}
-    </span>
   )
 }
 

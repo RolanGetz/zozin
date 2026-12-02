@@ -148,10 +148,22 @@ export function pagePattern(page: VerbPage): string | null {
  */
 export function similarPages(page: VerbPage, pages: readonly VerbPage[], limit = 8): VerbPage[] {
   const pattern = pagePattern(page)
-  if (!pattern) return []
+  return pattern ? pagesWithPattern(pattern, pages, page.slug, limit) : []
+}
+
+/**
+ * Pages with this vowel change except `excludeSlug`, ordered like `similarPages`. The trainer uses
+ * it with one verb's own pattern, which matters for homonyms (zweren: zwoer or zwoor).
+ */
+export function pagesWithPattern(
+  pattern: string,
+  pages: readonly VerbPage[],
+  excludeSlug: string,
+  limit = 8
+): VerbPage[] {
   const isB1Page = (p: VerbPage) => p.verbs.some(v => v.levels.includes("B1"))
   return pages
-    .filter(p => p.slug !== page.slug && pagePattern(p) === pattern)
+    .filter(p => p.slug !== excludeSlug && pagePattern(p) === pattern)
     .sort(
       (a, b) =>
         Number(isB1Page(b)) - Number(isB1Page(a)) ||
