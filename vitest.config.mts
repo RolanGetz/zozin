@@ -14,7 +14,7 @@ export default defineConfig({
       provider: "v8",
       // Terminal table only: no HTML report files to lint or commit.
       reporter: ["text"],
-      include: ["core/verb-page.ts", "features/verb-page/verb-page-text.ts", "features/trainer/vowel-hint.ts", "features/vowel-groups/vowel-groups-text.ts"],
+      include: ["core/verb-page.ts", "features/verb-page/verb-page-text.ts", "features/trainer/vowel-hint.ts", "features/vowel-groups/vowel-groups-text.ts", "core/verb-example.ts", "data/verb-examples.ts"],
       thresholds: { 100: true },
     },
   },

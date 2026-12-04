@@ -1,0 +1,42 @@
+{
+  "aandoen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "aankomen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "aanvragen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "aflopen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "afwassen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bakken": {
+    "width": 1536,
+    "height": 1024
+  },
+  "beginnen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "begrijpen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "behangen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bewegen": {
+    "width": 1536,
+    "height": 1024
+  }
+}

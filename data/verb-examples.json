@@ -1,0 +1,96 @@
+{
+  "aandoen": {
+    "sentence": "Tom deed zijn jas aan.",
+    "meaning": "Kleren aantrekken, bijvoorbeeld een jas of schoenen.",
+    "gloss": "Tom put on his coat",
+    "scene": "Tom in the hallway pushes one arm into an orange coat; rain on the window behind him.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "aankomen": {
+    "sentence": "Sara kwam om acht uur aan.",
+    "meaning": "Op de plaats komen waar je naartoe ging.",
+    "gloss": "Sara arrived at eight o'clock",
+    "scene": "Sara steps off a train onto a platform with an orange suitcase; Lies waves at her happily.",
+    "cast": [
+      "SARA",
+      "LIES"
+    ]
+  },
+  "aanvragen": {
+    "sentence": "Sara vroeg een identiteitskaart aan.",
+    "meaning": "Officieel vragen om iets te krijgen, zoals een document.",
+    "gloss": "Sara applied for an identity card",
+    "scene": "Sara at the counter of the town hall hands a form to a clerk; an orange card on the desk (blank, no text).",
+    "cast": [
+      "SARA"
+    ]
+  },
+  "aflopen": {
+    "sentence": "De film liep om tien uur af.",
+    "meaning": "Eindigen, voorbij zijn.",
+    "gloss": "the film ended at ten o'clock",
+    "scene": "Sara and Ama on a sofa; the TV shows a dark screen with blank lines rolling up; Ama yawns and stretches; orange blanket; dark window.",
+    "cast": [
+      "SARA",
+      "AMA"
+    ]
+  },
+  "afwassen": {
+    "sentence": "Tom waste na het eten af.",
+    "meaning": "Borden, glazen en pannen schoonmaken na het eten.",
+    "gloss": "Tom did the dishes after dinner",
+    "scene": "Tom at the sink washes a plate with an orange sponge; dirty plates on one side, clean plates in a rack on the other.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "bakken": {
+    "sentence": "Lies bakte een taart.",
+    "meaning": "Iets klaarmaken in de oven, zoals brood of taart.",
+    "gloss": "Lies baked a cake",
+    "scene": "Lies takes a cake out of the oven with orange oven gloves; she smiles proudly.",
+    "cast": [
+      "LIES"
+    ]
+  },
+  "beginnen": {
+    "sentence": "De les begon om negen uur.",
+    "meaning": "Starten: het eerste moment van iets.",
+    "gloss": "the lesson started at nine o'clock",
+    "scene": "A small classroom: teacher Tom at a blank whiteboard turns to greet students; Sara and Ama sit down and open notebooks; an orange wall clock without numbers, its hands pointing to nine o'clock.",
+    "cast": [
+      "SARA",
+      "TOM",
+      "AMA"
+    ]
+  },
+  "begrijpen": {
+    "sentence": "Ama begreep de oefening.",
+    "meaning": "Snappen wat iets betekent of hoe iets werkt.",
+    "gloss": "Ama understood the exercise",
+    "scene": "Ama at a desk with an open notebook, face lights up with a big \"aha\" smile, one hand raised; an orange desk lamp glows above her.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "behangen": {
+    "sentence": "Tom behing de kamer.",
+    "meaning": "Behang (papier) op de muur plakken.",
+    "gloss": "Tom wallpapered the room",
+    "scene": "Tom on a small step ladder smooths a strip of orange-patterned wallpaper onto a wall; a roll and a brush on the floor.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "bewegen": {
+    "sentence": "Lies bewoog elke ochtend in het park.",
+    "meaning": "Actief zijn met je lichaam, bijvoorbeeld wandelen of sporten.",
+    "gloss": "Lies exercised every morning in the park",
+    "scene": "Lies does gentle stretching exercises in a park, arms up; an orange water bottle on a bench.",
+    "cast": [
+      "LIES"
+    ]
+  }
+}

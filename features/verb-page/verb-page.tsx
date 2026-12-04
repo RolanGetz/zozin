@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { VowelChange } from "@/components/vowel-change"
 import { isB1, type Verb } from "@/core/verb"
+import { markPastForm } from "@/core/verb-example"
 import {
   markedForms,
   neighbourPages,
@@ -13,6 +14,7 @@ import {
   vowelChanges,
   type VerbPage as Page,
 } from "@/core/verb-page"
+import { getVerbExample, getVerbImage, verbImageSources } from "@/data/verb-examples"
 import { verbPages } from "@/data/verb-repository"
 import { formatForm } from "@/lib/format"
 import { SITE } from "@/lib/site"
@@ -157,6 +159,7 @@ function Meaning({ verb, withHeading }: { verb: Verb; withHeading: boolean }) {
           </div>
         ))}
       </dl>
+      <Example verb={verb} />
       <div className="space-y-1">
         {/* Under a meaning's h2 when the page has several meanings, otherwise right under the h1. */}
         {withHeading ? (
@@ -167,6 +170,53 @@ function Meaning({ verb, withHeading }: { verb: Verb; withHeading: boolean }) {
         <p>{auxiliarySentence(verb)}</p>
       </div>
     </section>
+  )
+}
+
+/**
+ * Example sentence in the imperfectum with its picture and a short Dutch meaning ("Betekenis"),
+ * as in NT2 textbooks: no translations. Below the forms, so the picture is never the LCP element.
+ */
+function Example({ verb }: { verb: Verb }) {
+  const example = getVerbExample(verb.id)
+  if (!example) return null
+  const image = getVerbImage(verb.id)
+  const sources = verbImageSources(verb.id)
+  return (
+    <figure className="space-y-3 overflow-hidden rounded-xl border bg-card">
+      {image && (
+        <picture>
+          <source type="image/avif" srcSet={sources.avif} sizes="(min-width: 672px) 672px, 100vw" />
+          <source type="image/webp" srcSet={sources.webp} sizes="(min-width: 672px) 672px, 100vw" />
+          <img
+            src={sources.fallback}
+            alt={example.sentence}
+            width={image.width}
+            height={image.height}
+            loading="lazy"
+            decoding="async"
+            className="h-auto w-full"
+          />
+        </picture>
+      )}
+      <figcaption className="space-y-2 px-4 pb-4">
+        <p className="text-lg" lang="nl">
+          {markPastForm(example.sentence, verb.pastSingular).map((part, index) =>
+            part.form ? (
+              <strong key={index} className="font-semibold text-primary">
+                {part.text}
+              </strong>
+            ) : (
+              <span key={index}>{part.text}</span>
+            )
+          )}
+        </p>
+        <p className="text-sm text-muted-foreground" lang="nl">
+          <span className="mr-2 rounded bg-muted px-1.5 py-0.5 text-xs font-medium text-foreground">Betekenis</span>
+          {example.meaning}
+        </p>
+      </figcaption>
+    </figure>
   )
 }
 
