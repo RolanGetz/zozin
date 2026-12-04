@@ -92,5 +92,99 @@
     "cast": [
       "LIES"
     ]
+  },
+  "bezoeken": {
+    "sentence": "Sara bezocht Lies op zondag.",
+    "meaning": "Naar iemand toe gaan om hem of haar te zien.",
+    "gloss": "Sara visited Lies on Sunday",
+    "scene": "Lies opens her front door and smiles widely; Sara stands on the doorstep holding a bunch of orange flowers.",
+    "cast": [
+      "SARA",
+      "LIES"
+    ]
+  },
+  "bijten": {
+    "sentence": "Ama beet in een wafel.",
+    "meaning": "Met je tanden in iets drukken.",
+    "gloss": "Ama bit into a waffle",
+    "scene": "Ama takes a big bite of a Belgian waffle; the waffle is the orange accent, a few crumbs fall.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "blazen": {
+    "sentence": "Lies blies op haar hete soep.",
+    "meaning": "Lucht met kracht uit je mond laten gaan.",
+    "gloss": "Lies blew on her hot soup",
+    "scene": "Lies sits at a table and blows on a spoon of soup; steam rises from an orange soup bowl.",
+    "cast": [
+      "LIES"
+    ]
+  },
+  "blijven": {
+    "sentence": "Tom bleef thuis.",
+    "meaning": "Niet weggaan; op dezelfde plaats zijn.",
+    "gloss": "Tom stayed at home",
+    "scene": "Seen from inside a living room: Sara and Ama walk out through the open front door in their coats, waving goodbye; Tom stays behind, sitting relaxed on the sofa in slippers and waving back. An orange cushion on the sofa next to him. Nobody is ill.",
+    "cast": [
+      "TOM",
+      "SARA",
+      "AMA"
+    ]
+  },
+  "breken": {
+    "sentence": "Ama brak per ongeluk een kopje.",
+    "meaning": "In stukken laten gaan.",
+    "gloss": "Ama accidentally broke a cup",
+    "scene": "In a kitchen an orange cup lies in pieces on the floor; Ama stands next to it with both hands on her cheeks, shocked.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "brengen": {
+    "sentence": "Tom bracht Ama naar school.",
+    "meaning": "Met iemand of iets meegaan naar een plaats.",
+    "gloss": "Tom took Ama to school",
+    "scene": "Tom and Ama arrive at a school gate on bicycles; Ama waves goodbye, wearing an orange backpack.",
+    "cast": [
+      "TOM",
+      "AMA"
+    ]
+  },
+  "denken": {
+    "sentence": "Sara dacht aan haar familie.",
+    "meaning": "Iets of iemand in je gedachten hebben.",
+    "gloss": "Sara was thinking of her family",
+    "scene": "Sara sits by a window holding a framed family photo and smiles softly; a thought cloud above her shows a small house and three simple figures (no text). An orange cushion on the chair.",
+    "cast": [
+      "SARA"
+    ]
+  },
+  "doen": {
+    "sentence": "Tom deed boodschappen in de supermarkt.",
+    "meaning": "Iets maken of uitvoeren; met iets bezig zijn.",
+    "gloss": "Tom did the shopping in the supermarket",
+    "scene": "Tom walks through a supermarket aisle pushing a shopping cart with bread, milk and vegetables; an orange shopping basket sits in the cart. Shelves with plain products, no labels.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "dragen": {
+    "sentence": "Tom droeg een zware doos.",
+    "meaning": "Iets vasthouden en meenemen terwijl je loopt.",
+    "gloss": "Tom carried a heavy box",
+    "scene": "Tom carries a big orange cardboard box in both arms, leaning back and straining a little, through a doorway.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "drinken": {
+    "sentence": "Lies dronk een kopje koffie.",
+    "meaning": "Iets vloeibaars door je mond binnenkrijgen.",
+    "gloss": "Lies drank a cup of coffee",
+    "scene": "Lies sits at a small kitchen table, eyes closed with pleasure, sipping from an orange coffee cup with steam; a small plate with a speculoos biscuit.",
+    "cast": [
+      "LIES"
+    ]
   }
 }
