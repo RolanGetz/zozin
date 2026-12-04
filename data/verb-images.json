@@ -78,5 +78,45 @@
   "drinken": {
     "width": 1536,
     "height": 1024
+  },
+  "eten": {
+    "width": 1536,
+    "height": 1024
+  },
+  "gaan": {
+    "width": 1536,
+    "height": 1024
+  },
+  "genezen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "geven": {
+    "width": 1536,
+    "height": 1024
+  },
+  "gieten": {
+    "width": 1536,
+    "height": 1024
+  },
+  "hangen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "hebben": {
+    "width": 1536,
+    "height": 1024
+  },
+  "helpen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "houden": {
+    "width": 1536,
+    "height": 1024
+  },
+  "innemen": {
+    "width": 1536,
+    "height": 1024
   }
 }

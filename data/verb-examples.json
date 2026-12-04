@@ -186,5 +186,97 @@
     "cast": [
       "LIES"
     ]
+  },
+  "eten": {
+    "sentence": "Ama at frietjes met mayonaise.",
+    "meaning": "Voedsel in je mond nemen en doorslikken.",
+    "gloss": "Ama ate fries with mayonnaise",
+    "scene": "Ama sits on a bench and eats Belgian fries from an orange paper cone with a small wooden fork, a dab of mayonnaise on top; she looks happy.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "gaan": {
+    "sentence": "Sara ging naar de bakker.",
+    "meaning": "Je naar een andere plaats bewegen.",
+    "gloss": "Sara went to the bakery",
+    "scene": "Sara walks along a pavement towards a small bakery with loaves of bread in the window (no sign, no text); she carries an orange shopping bag; seen from the side so the direction of walking is clear.",
+    "cast": [
+      "SARA"
+    ]
+  },
+  "genezen": {
+    "sentence": "Tom genas snel.",
+    "meaning": "Weer gezond worden.",
+    "gloss": "Tom got better quickly",
+    "scene": "Two halves side by side with a simple arrow between them (no text): left, Tom lies in bed, pale, with a thermometer; right, the same Tom stands by the window, healthy and smiling, opening the curtains to the sun. An orange blanket on the bed in both halves.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "geven": {
+    "sentence": "Lies gaf Ama een cadeau.",
+    "meaning": "Iets aan iemand overhandigen, zodat die het krijgt.",
+    "gloss": "Lies gave Ama a present",
+    "scene": "Lies hands a gift wrapped in orange paper with a ribbon to Ama, who reaches for it with a surprised, happy face.",
+    "cast": [
+      "LIES",
+      "AMA"
+    ]
+  },
+  "gieten": {
+    "sentence": "Tom goot melk in zijn koffie.",
+    "meaning": "Een vloeistof uit iets laten stromen.",
+    "gloss": "Tom poured milk into his coffee",
+    "scene": "At a kitchen table Tom pours milk from a small jug into an orange coffee cup; a thin stream of milk is clearly visible.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "hangen": {
+    "sentence": "Tom hing een schilderij aan de muur.",
+    "meaning": "Iets ergens aan vastmaken, zodat het niet op de grond staat.",
+    "gloss": "Tom hung a painting on the wall",
+    "scene": "Tom holds a painting with an orange frame (simple landscape inside, no text) against the wall and hangs it on a nail; a hammer lies on a small table.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "hebben": {
+    "sentence": "Ama had een nieuwe fiets.",
+    "meaning": "Iets bezitten; iets is van jou.",
+    "gloss": "Ama had a new bicycle",
+    "scene": "Ama stands proudly next to a shiny new orange bicycle, one hand on the handlebar, smiling widely.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "helpen": {
+    "sentence": "Ama hielp Lies met de boodschappen.",
+    "meaning": "Iets voor of met iemand doen, zodat het makkelijker is.",
+    "gloss": "Ama helped Lies with the shopping",
+    "scene": "On a pavement Ama carries two heavy shopping bags (one orange) for Lies; Lies walks next to her with a walking stick, smiling gratefully.",
+    "cast": [
+      "AMA",
+      "LIES"
+    ]
+  },
+  "houden": {
+    "sentence": "Sara hield van koken.",
+    "meaning": "Iets of iemand heel graag hebben (houden van).",
+    "gloss": "Sara loved cooking",
+    "scene": "Sara stirs a big orange pot on the stove with a wooden spoon and smiles with joy; a few small hearts rise up with the steam (no text).",
+    "cast": [
+      "SARA"
+    ]
+  },
+  "innemen": {
+    "sentence": "Lies nam haar medicijnen in.",
+    "meaning": "Medicijnen slikken.",
+    "gloss": "Lies took her medicine",
+    "scene": "Lies sits at a kitchen table and swallows a pill with a glass of water; an open orange pill box with compartments lies in front of her (no text).",
+    "cast": [
+      "LIES"
+    ]
   }
 }
