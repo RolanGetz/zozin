@@ -8,7 +8,7 @@
 //                              data/verb-images.json, which the verb pages read.
 //
 // Source folder: --src <dir>, or ZOZIN_IMAGES, or ../zozin-notes/images.
-import { existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs"
+import { existsSync, mkdirSync, readdirSync, statSync, writeFileSync } from "node:fs"
 import { readFile } from "node:fs/promises"
 import path from "node:path"
 import sharp from "sharp"
@@ -137,6 +137,11 @@ async function build() {
       problems.push(`${file}: ${width}×${height} is not 3:2, skipped`)
       continue
     }
+    manifest[id] = { width: 1536, height: 1024 }
+    // Only redo pictures whose source changed: AVIF at effort 6 takes a few seconds each.
+    const outputs = WIDTHS.flatMap(w => ["avif", "webp"].map(ext => path.join(OUT_DIR, `${id}-${w}.${ext}`)))
+    const sourceTime = statSync(input).mtimeMs
+    if (outputs.every(out => existsSync(out) && statSync(out).mtimeMs >= sourceTime)) continue
     const sizes = []
     for (const w of WIDTHS) {
       // sharp drops all metadata (EXIF, C2PA, ICC) unless asked to keep it; colours end up in sRGB.
@@ -145,7 +150,6 @@ async function build() {
       const webp = await image.clone().webp({ quality: 75 }).toFile(path.join(OUT_DIR, `${id}-${w}.webp`))
       sizes.push(`${w}: avif ${Math.round(avif.size / 1024)} KB, webp ${Math.round(webp.size / 1024)} KB`)
     }
-    manifest[id] = { width: 1536, height: 1024 }
     console.log(`${id.padEnd(16)} ${sizes.join(" · ")}`)
   }
   writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + "\n")

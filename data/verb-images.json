@@ -38,5 +38,45 @@
   "bewegen": {
     "width": 1536,
     "height": 1024
+  },
+  "bezoeken": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bijten": {
+    "width": 1536,
+    "height": 1024
+  },
+  "blazen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "blijven": {
+    "width": 1536,
+    "height": 1024
+  },
+  "breken": {
+    "width": 1536,
+    "height": 1024
+  },
+  "brengen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "denken": {
+    "width": 1536,
+    "height": 1024
+  },
+  "doen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "dragen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "drinken": {
+    "width": 1536,
+    "height": 1024
   }
 }
