@@ -118,5 +118,45 @@
   "innemen": {
     "width": 1536,
     "height": 1024
+  },
+  "kiezen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "kijken": {
+    "width": 1536,
+    "height": 1024
+  },
+  "komen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "kopen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "krijgen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "kunnen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "laten": {
+    "width": 1536,
+    "height": 1024
+  },
+  "lezen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "liggen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "lopen": {
+    "width": 1536,
+    "height": 1024
   }
 }

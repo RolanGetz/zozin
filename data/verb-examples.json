@@ -278,5 +278,97 @@
     "cast": [
       "LIES"
     ]
+  },
+  "kiezen": {
+    "sentence": "Ama koos de oranje jas.",
+    "meaning": "Uit verschillende dingen er één nemen.",
+    "gloss": "Ama chose the orange jacket",
+    "scene": "In a clothing shop Ama holds up an orange jacket and smiles; a teal jacket and a blue jacket hang on the rail behind her, not chosen.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "kijken": {
+    "sentence": "Tom keek naar de vogels in de tuin.",
+    "meaning": "Je ogen ergens op richten.",
+    "gloss": "Tom watched the birds in the garden",
+    "scene": "Tom stands at a window, leaning forward, watching two small birds at an orange bird feeder hanging from a tree in the garden.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "komen": {
+    "sentence": "Lies kwam naar het feest.",
+    "meaning": "Naar de plaats gaan waar iemand anders is.",
+    "gloss": "Lies came to the party",
+    "scene": "Lies steps through a door into a living room with a few orange balloons; Sara and Tom welcome her with open arms.",
+    "cast": [
+      "LIES",
+      "SARA",
+      "TOM"
+    ]
+  },
+  "kopen": {
+    "sentence": "Sara kocht appels op de markt.",
+    "meaning": "Iets krijgen en er geld voor betalen.",
+    "gloss": "Sara bought apples at the market",
+    "scene": "At a market stall Sara pays a smiling vendor with a coin from an orange purse; the vendor hands her a paper bag with apples; crates of fruit on the stall (no signs, no text).",
+    "cast": [
+      "SARA"
+    ]
+  },
+  "krijgen": {
+    "sentence": "Ama kreeg een brief.",
+    "meaning": "Iets ontvangen van iemand.",
+    "gloss": "Ama received a letter",
+    "scene": "Ama takes an orange envelope out of a letterbox at the front door and looks at it with a happy, curious face (no writing on the envelope).",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "kunnen": {
+    "sentence": "Tom kon het potje niet openen.",
+    "meaning": "In staat zijn om iets te doen.",
+    "gloss": "Tom could not open the jar",
+    "scene": "In the kitchen Tom tries very hard to twist the lid of a small jam jar with an orange lid; his face is red with effort and a few sweat drops fly off.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "laten": {
+    "sentence": "Tom liet zijn sleutels vallen.",
+    "meaning": "Ervoor zorgen of toestaan dat iets gebeurt (laten vallen, laten zien).",
+    "gloss": "Tom dropped his keys",
+    "scene": "At the front door Tom looks down in surprise as his bunch of keys with an orange key ring falls from his hand towards the floor; small motion lines show the fall.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "lezen": {
+    "sentence": "Lies las de krant.",
+    "meaning": "Geschreven tekst bekijken en begrijpen.",
+    "gloss": "Lies read the newspaper",
+    "scene": "Lies sits in an armchair with her glasses on her nose, reading a big newspaper (only grey lines, no real text); an orange mug of tea on a small table.",
+    "cast": [
+      "LIES"
+    ]
+  },
+  "liggen": {
+    "sentence": "Ama lag in het gras.",
+    "meaning": "Met je hele lichaam plat op iets zijn.",
+    "gloss": "Ama lay in the grass",
+    "scene": "Ama lies on her back in the grass in a park, hands behind her head, looking up at the clouds and smiling; an orange cap lies next to her.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "lopen": {
+    "sentence": "Tom liep elke ochtend in het park.",
+    "meaning": "Te voet gaan; in Vlaanderen ook: rennen, joggen.",
+    "gloss": "Tom ran every morning in the park",
+    "scene": "Tom jogs along a park path in his usual clothes plus running shoes, with an orange sweatband on his head; trees and a bench in the background.",
+    "cast": [
+      "TOM"
+    ]
   }
 }
