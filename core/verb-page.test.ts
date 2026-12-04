@@ -6,6 +6,8 @@ import {
   neighbourPages,
   pagePattern,
   pagesWithPattern,
+  patternId,
+  vowelGroups,
   similarPages,
   verbSlug,
   vowelChanges,
@@ -139,6 +141,27 @@ describe("similarPages and neighbourPages", () => {
 
   it("has no similar pages without a vowel change", () => {
     expect(similarPages(page("zullen"), pages)).toEqual([])
+  })
+
+  it("groups pages by vowel change, largest group first, best example first", () => {
+    const groups = vowelGroups(pages)
+    expect(groups.map(g => [g.pattern, g.pages.map(p => p.slug)])).toEqual([
+      ["e – o – o", ["melken", "treffen", "trekken", "zwemmen", "uittrekken"]],
+      ["oo – ie – oo", ["lopen"]],
+    ])
+    expect(groups[0]).toMatchObject({ id: "e-o-o", changes: true })
+  })
+
+  it("sorts equal groups alphabetically and marks groups without a change", () => {
+    const groups = vowelGroups(
+      buildVerbPages([
+        makeVerb({ id: "bakken", infinitive: "bakken", pastSingular: "bakte", pastParticiple: "gebakken" }),
+        makeVerb({ id: "lachen", infinitive: "lachen", pastSingular: "lachte", pastParticiple: "gelachen" }),
+        makeVerb({ id: "rijden", infinitive: "rijden", pastSingular: "reed", pastParticiple: "gereden" }),
+      ])
+    )
+    expect(groups.map(g => [g.id, g.changes])).toEqual([["a-a-a", false], ["ij-ee-ee", true]])
+    expect(patternId("ie – oo – oo")).toBe("ie-oo-oo")
   })
 
   it("finds the previous and next page", () => {

@@ -161,16 +161,58 @@ export function pagesWithPattern(
   excludeSlug: string,
   limit = 8
 ): VerbPage[] {
-  const isB1Page = (p: VerbPage) => p.verbs.some(v => v.levels.includes("B1"))
   return pages
     .filter(p => p.slug !== excludeSlug && pagePattern(p) === pattern)
-    .sort(
-      (a, b) =>
-        Number(isB1Page(b)) - Number(isB1Page(a)) ||
-        a.slug.length - b.slug.length ||
-        a.slug.localeCompare(b.slug, "nl")
-    )
+    .sort(byRelevance)
     .slice(0, limit)
+}
+
+/** True when one of the meanings on the page is a B1 verb. */
+export const isB1Page = (p: VerbPage): boolean => p.verbs.some(v => v.levels.includes("B1"))
+
+/** B1 first, then shorter words (komen before opkomen), then alphabetical. */
+function byRelevance(a: VerbPage, b: VerbPage): number {
+  return (
+    Number(isB1Page(b)) - Number(isB1Page(a)) ||
+    a.slug.length - b.slug.length ||
+    a.slug.localeCompare(b.slug, "nl")
+  )
+}
+
+/** All pages that share one vowel change, e.g. "ij – ee – ee": rijden, blijven, schrijven… */
+export type VowelGroup = {
+  pattern: string
+  /** Anchor on /klinkerwisseling: "ij – ee – ee" -> "ij-ee-ee". */
+  id: string
+  changes: boolean
+  /** Ordered like `similarPages`, so the first page is the best example. */
+  pages: VerbPage[]
+}
+
+/** "ij – ee – ee" -> "ij-ee-ee" */
+export const patternId = (pattern: string): string => pattern.split(" – ").join("-")
+
+/**
+ * Groups pages by vowel change for the overview page: largest group first, equal sizes
+ * alphabetically. Pages without a pattern (zullen) are left out.
+ */
+export function vowelGroups(pages: readonly VerbPage[]): VowelGroup[] {
+  const byPattern = new Map<string, VerbPage[]>()
+  for (const page of pages) {
+    const pattern = pagePattern(page)
+    if (!pattern) continue
+    const group = byPattern.get(pattern)
+    if (group) group.push(page)
+    else byPattern.set(pattern, [page])
+  }
+  return [...byPattern]
+    .map(([pattern, group]) => ({
+      pattern,
+      id: patternId(pattern),
+      changes: vowelChanges(pattern),
+      pages: group.sort(byRelevance),
+    }))
+    .sort((a, b) => b.pages.length - a.pages.length || a.pattern.localeCompare(b.pattern, "nl"))
 }
 
 /** Previous and next page in alphabetical order, for browsing. */

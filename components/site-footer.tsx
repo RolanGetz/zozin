@@ -9,6 +9,7 @@ const GROUPS: { title: string; links: FooterLink[] }[] = [
     links: [
       { href: "/oefenen", label: "Oefenen" },
       { href: "/lijst", label: "Lijst" },
+      { href: "/klinkerwisseling", label: "Klinkerwisseling" },
       { href: "/chat", label: "In ChatGPT en Claude" },
     ],
   },
