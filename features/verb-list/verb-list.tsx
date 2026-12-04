@@ -68,7 +68,11 @@ export function VerbList() {
         <h1 className="text-3xl font-bold tracking-tight">Sterke werkwoorden</h1>
         <p className="max-w-2xl text-muted-foreground">
           Infinitief, verleden tijd en voltooid deelwoord in één overzicht. Verberg een kolom om jezelf
-          te overhoren en tik op een cel om het antwoord te zien.
+          te overhoren en tik op een cel om het antwoord te zien. Liever per rijtje leren?{" "}
+          <Link href="/klinkerwisseling" className="font-medium text-primary hover:underline">
+            Werkwoorden per klinkerwisseling
+          </Link>
+          .
         </p>
       </header>
 

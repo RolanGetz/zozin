@@ -8,6 +8,7 @@ import {
   markedForms,
   neighbourPages,
   pagePattern,
+  patternId,
   similarPages,
   vowelChanges,
   type VerbPage as Page,
@@ -104,6 +105,13 @@ export function VerbPage({ page }: { page: Page }) {
               </li>
             ))}
           </ul>
+          {pattern && (
+            <p className="text-sm">
+              <Link href={`/klinkerwisseling#${patternId(pattern)}`} className="font-medium text-primary hover:underline">
+                Alle werkwoorden met {pattern} →
+              </Link>
+            </p>
+          )}
         </section>
       )}
 
