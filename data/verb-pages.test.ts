@@ -32,7 +32,7 @@ describe("verb pages built from verbs.json", () => {
   })
 
   // vowel-patterns.json holds the vowel change of every verb, checked by hand against the grammar
-  // (2.12.2026). The rule in core/verb-page.ts is a heuristic: this keeps it honest for all 282
+  // (2.12.2026). The rule in core/verb-page.ts is a heuristic: this keeps it honest for all 280
   // verbs, and a new verb in verbs.json fails here until its pattern is reviewed and added.
   it("matches the reviewed vowel change of every verb", () => {
     const reviewed: Record<string, string | null> = reviewedPatterns

@@ -85,7 +85,16 @@ describe("verbs.json integrity", () => {
     for (const v of homonyms) expect(v.hint, `${v.id} needs a hint`).toBeTruthy()
   })
 
-  it("every legacy index still points to an existing verb", () => {
-    for (const id of legacyIndex) expect(getVerb(id), id).toBeDefined()
+  // Positions in the legacy index must never change. Verbs removed from the list since
+  // (weak verbs, 4.12.2026) stay in it; old saved progress just skips them.
+  const REMOVED = new Set(["omdraaien", "omkeren"])
+
+  it("every legacy index points to an existing verb or a removed one", () => {
+    for (const id of legacyIndex) expect(REMOVED.has(id) || getVerb(id) !== undefined, id).toBe(true)
+    for (const id of REMOVED) expect(getVerb(id), id).toBeUndefined()
+  })
+
+  it("skips removed verbs in saved ids", () => {
+    expect(getVerbs(["omdraaien", "lopen"]).map(v => v.id)).toEqual(["lopen"])
   })
 })
