@@ -1330,16 +1330,6 @@
     "levels": []
   },
   {
-    "id": "omdraaien",
-    "infinitive": "omdraaien",
-    "pastSingular": "draaide om",
-    "pastPlural": "draaiden om",
-    "pastParticiple": "omgedraaid",
-    "auxiliary": "hebben",
-    "perfectTense": "ik heb omgedraaid",
-    "levels": []
-  },
-  {
     "id": "omgaan",
     "infinitive": "omgaan",
     "pastSingular": "ging om",
@@ -1347,16 +1337,6 @@
     "pastParticiple": "omgegaan",
     "auxiliary": "zijn",
     "perfectTense": "ik ben omgegaan",
-    "levels": []
-  },
-  {
-    "id": "omkeren",
-    "infinitive": "omkeren",
-    "pastSingular": "keerde om",
-    "pastPlural": "keerden om",
-    "pastParticiple": "omgekeerd",
-    "auxiliary": "hebben",
-    "perfectTense": "ik heb omgekeerd",
     "levels": []
   },
   {

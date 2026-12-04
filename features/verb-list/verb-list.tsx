@@ -156,7 +156,7 @@ export function VerbList() {
               return (
                 <tr key={verb.id} className="align-middle transition-colors hover:bg-muted/40 print:break-inside-avoid">
                   <td className="px-3 py-2.5 font-semibold break-words sm:px-4">
-                    {/* No prefetch: the list has 282 links and most visitors open one or none. */}
+                    {/* No prefetch: the list has 280 links and most visitors open one or none. */}
                     <Link
                       href={`/werkwoord/${verbSlug(verb.infinitive)}`}
                       prefetch={false}
