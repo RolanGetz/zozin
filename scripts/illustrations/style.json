@@ -1,0 +1,10 @@
+{
+  "sheet": "ref_mensen.png",
+  "style": "Flat vector illustration for a Dutch language textbook. Clean simple shapes, solid fills, no gradients, no texture, no photorealism. Thin dark brown outlines (#3B2F2A) with rounded ends. Limited palette: warm cream background (#FAF6F0), orange accent (#E0662A) on exactly one key object, muted teal (#5F9EA0), soft blue (#8FB8D8), sand (#E8D5B5); natural, varied skin tones. Friendly, expressive faces with simple dot eyes and clear emotions; body language tells the story. Minimal setting: at most three props that explain the action, plenty of empty space, no busy background. Eye-level view, characters large and centred, readable on a small phone screen. Absolutely no text, letters, numbers, logos or speech bubbles anywhere (clocks, screens and papers stay blank). Landscape, 3:2.",
+  "cards": {
+    "SARA": "woman, about 30, Moroccan-Belgian, warm light-brown skin. Dark brown curly hair in a loose high bun, a few curls loose. Olive green open cardigan (#8F9A5B) with two front pockets over a plain white top. Light blue jeans (#7A9CC0). White sneakers. No jewellery.",
+    "TOM": "man, about 45, Flemish, fair skin. Short wavy red-brown hair and a short red-brown beard (#B5763F). Round thin-frame glasses, always on. Teal crew-neck sweater (#6F9A98). Grey trousers (#8A817A). Dark brown shoes.",
+    "AMA": "girl, about 16, Ghanaian-Belgian, dark brown skin. Long thin box braids with a centre parting. Small gold hoop earrings. Warm yellow hoodie (#FBBF4A) with drawstrings and a front pocket. Dark navy jeans (#44566C). White sneakers.",
+    "LIES": "woman, about 70, fair skin, smile wrinkles. Short grey bob (#C9C2BC). Small round glasses on a thin brown cord: hanging around her neck, on her nose only when she reads or does careful work. Small pearl stud earrings. Soft blue button cardigan (#A1BDDB) over a white top. Beige knee-length skirt (#E5C5A5). Brown flat shoes."
+  }
+}
