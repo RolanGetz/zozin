@@ -89,7 +89,7 @@ export function VerbPage({ page }: { page: Page }) {
           </p>
           <p className="text-sm text-muted-foreground">
             {pattern && vowelChanges(pattern)
-              ? "Alleen de klinker verandert. Deze werkwoorden doen hetzelfde, dus leer ze samen:"
+              ? "Deze werkwoorden hebben dezelfde klinkerwisseling, dus leer ze samen:"
               : "De klinker blijft hetzelfde. Bij deze werkwoorden ook, dus leer ze samen:"}
           </p>
           <ul className="flex flex-wrap gap-2">
