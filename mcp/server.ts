@@ -38,7 +38,7 @@ export const SERVER_INFO = {
 }
 
 export const SERVER_INSTRUCTIONS = `ZoZin is a trainer for Dutch strong (irregular) verbs: past tense singular and plural, past participle and the auxiliary (hebben/zijn) of the perfect tense.
-To quiz the user: call start_practice. It opens an interactive trainer in the chat where the user types the answers and gets them checked. While it is open, do not quiz in chat as well; reply in one short sentence and wait. The trainer reports the result to you when the user finishes.
+To quiz the user: call start_practice. It opens an interactive trainer in the chat: the user types the answers there, the trainer checks them and reports the result to you when the user finishes. While the trainer is open, the quiz runs inside it, not in chat.
 Only if the user says they cannot see the trainer, or your client cannot show apps, quiz in chat: one verb at a time, ask for its forms, then call check_answer.
 Never reveal or hint at the forms of a verb the user is practising before they have answered, not even as a "format example".
 For a quick lookup ("what is the past tense of zwemmen?") use get_verb.`
@@ -67,7 +67,7 @@ export function practiceText({ cards }: StartPracticeOutput): string {
   const list = cards.map(c => (c.hint ? `${c.id} (${c.hint})` : c.id)).join(", ")
   return [
     `The ZoZin trainer is now shown to the user with ${cards.length} verbs: ${list}.`,
-    "The user answers inside the trainer. Do NOT quiz in chat and do NOT write any verb forms or examples of forms. Reply with one short encouraging sentence; the trainer sends you the result when the user finishes.",
+    "The user answers inside the trainer, which checks each answer and sends you the result when the user finishes. The quiz runs there, not in chat, and verb forms (even as examples) are not shown in chat because they would give the answers away.",
     "Only if the user says they cannot see the trainer: quiz in chat one verb at a time and check each answer with check_answer.",
   ].join("\n")
 }
