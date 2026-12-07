@@ -221,7 +221,7 @@ function CustomPicker({
                     {v.hint && <span className="text-muted-foreground"> ({v.hint})</span>}
                   </span>
                   {isB1(v) && (
-                    <Badge variant="outline" className="ml-auto border-primary/40 px-1 py-0 text-[0.6rem] text-primary">
+                    <Badge variant="outline" className="ml-auto border-primary/40 px-1 py-0 text-[0.6rem] text-primary-text">
                       B1
                     </Badge>
                   )}

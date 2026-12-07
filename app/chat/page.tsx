@@ -30,7 +30,7 @@ export default function ChatPage() {
     <article className="mx-auto max-w-2xl space-y-12 leading-relaxed">
       <header className="space-y-3">
         <h1 className="text-3xl font-bold tracking-tight text-balance">
-          {SITE.name} in <span className="text-primary">ChatGPT en Claude</span>
+          {SITE.name} in <span className="text-primary-text">ChatGPT en Claude</span>
         </h1>
         <p className="text-lg text-pretty text-muted-foreground">
           Oefen de sterke werkwoorden zonder de chat te verlaten. Je typt de antwoorden in een interactieve trainer,
@@ -89,14 +89,14 @@ export default function ChatPage() {
           </li>
           <li>
             <strong>Data</strong>: no accounts, no personal data stored. See the{" "}
-            <Link href="/privacy" className="text-primary underline-offset-4 hover:underline">
+            <Link href="/privacy" className="text-primary-text underline-offset-4 hover:underline">
               privacy policy
             </Link>
             .
           </li>
           <li>
             <strong>Support</strong>:{" "}
-            <a href={`mailto:${SITE.contactEmail}`} className="text-primary underline-offset-4 hover:underline">
+            <a href={`mailto:${SITE.contactEmail}`} className="text-primary-text underline-offset-4 hover:underline">
               {SITE.contactEmail}
             </a>
           </li>

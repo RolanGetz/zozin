@@ -4,60 +4,68 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * Palette: warm off-white / deep slate neutrals with a Dutch-orange accent.
- * All colours are OKLCH so light and dark keep the same perceived contrast.
+ * Belgian-inspired palette: warm cream, charcoal, gold and restrained red.
+ * Primary fills and primary text have separate tokens: gold needs dark text
+ * on buttons, while links and highlighted words need ochre on light surfaces.
  */
 :root {
   --radius: 0.75rem;
 
-  --background: oklch(0.99 0.004 80);
-  --foreground: oklch(0.22 0.02 260);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.02 260);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.02 260);
+  --background: #FAF6F0;
+  --foreground: #211E1A;
+  --card: #FFFFFF;
+  --card-foreground: #211E1A;
+  --popover: #FFFFFF;
+  --popover-foreground: #211E1A;
 
-  /* L 0.56 keeps WCAG AA contrast (≥ 4.5:1) both ways: white text on primary and primary text on the background. */
-  --primary: oklch(0.56 0.19 40);
-  --primary-foreground: oklch(0.99 0.004 80);
-  --secondary: oklch(0.96 0.008 80);
-  --secondary-foreground: oklch(0.28 0.02 260);
-  --muted: oklch(0.96 0.006 80);
-  --muted-foreground: oklch(0.5 0.02 260);
-  --accent: oklch(0.95 0.03 55);
-  --accent-foreground: oklch(0.38 0.12 40);
+  --primary: #E9BC35;
+  --primary-foreground: #211E1A;
+  --primary-text: #806000;
+  --secondary: #F0E9DF;
+  --secondary-foreground: #38322C;
+  --muted: #F0E9DF;
+  --muted-foreground: #70685E;
+  --accent: #F7EBC4;
+  --accent-foreground: #725500;
 
-  --destructive: oklch(0.56 0.21 25);
-  --success: oklch(0.56 0.14 150);
+  --brand-red: #B83A3E;
+  --destructive: #B83A3E;
+  --destructive-foreground: #FFFFFF;
+  --success: #34735A;
+  --info: #356E70;
 
-  --border: oklch(0.91 0.008 80);
-  --input: oklch(0.88 0.01 80);
-  --ring: oklch(0.56 0.19 40 / 55%);
+  --border: #E2D9CB;
+  --input: #ADA292;
+  --ring: #806000;
 }
 
 .dark {
-  --background: oklch(0.17 0.014 260);
-  --foreground: oklch(0.95 0.006 260);
-  --card: oklch(0.21 0.016 260);
-  --card-foreground: oklch(0.95 0.006 260);
-  --popover: oklch(0.23 0.016 260);
-  --popover-foreground: oklch(0.95 0.006 260);
+  --background: #191714;
+  --foreground: #F5F0E7;
+  --card: #24211E;
+  --card-foreground: #F5F0E7;
+  --popover: #2C2823;
+  --popover-foreground: #F5F0E7;
 
-  --primary: oklch(0.75 0.16 52);
-  --primary-foreground: oklch(0.2 0.03 45);
-  --secondary: oklch(0.26 0.016 260);
-  --secondary-foreground: oklch(0.92 0.006 260);
-  --muted: oklch(0.25 0.014 260);
-  --muted-foreground: oklch(0.7 0.016 260);
-  --accent: oklch(0.3 0.04 50);
-  --accent-foreground: oklch(0.88 0.08 60);
+  --primary: #F2CA50;
+  --primary-foreground: #211E1A;
+  --primary-text: #F2CA50;
+  --secondary: #302B25;
+  --secondary-foreground: #E8DFD2;
+  --muted: #302B25;
+  --muted-foreground: #BEB5A9;
+  --accent: #3B311B;
+  --accent-foreground: #F2CA50;
 
-  --destructive: oklch(0.68 0.18 22);
-  --success: oklch(0.74 0.14 150);
+  --brand-red: #F07C80;
+  --destructive: #F07C80;
+  --destructive-foreground: #211E1A;
+  --success: #8EC9A8;
+  --info: #91C1BB;
 
-  --border: oklch(1 0 0 / 9%);
-  --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.75 0.16 52 / 55%);
+  --border: #494137;
+  --input: #74695B;
+  --ring: #F2CA50;
 }
 
 @theme inline {
@@ -76,6 +84,7 @@
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-text: var(--primary-text);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
@@ -83,7 +92,10 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
   --color-success: var(--success);
+  --color-info: var(--info);
+  --color-brand-red: var(--brand-red);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);

@@ -34,7 +34,7 @@ export function SiteHeader() {
             priority
           />
           <span className="hidden sm:inline">
-            Zo<span className="text-primary">Zin</span>
+            Zo<span className="text-brand-red">Zin</span>
           </span>
         </Link>
         <nav className="flex items-center gap-1 text-sm">

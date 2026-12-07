@@ -48,7 +48,7 @@ export function VowelGroups() {
           </div>
           <p className="text-sm text-muted-foreground">
             <span className={NOT_IN_B1}>
-              Werkwoorden met een <span className="rounded border border-primary/50 px-1">oranje rand</span> zijn
+              Werkwoorden met een <span className="rounded border border-primary/50 px-1">gele rand</span> zijn
               B1-werkwoorden. Kies B1 om alleen die te zien.
             </span>
             <span className={ONLY_IN_B1}>Je ziet alleen de B1-werkwoorden. Kies Alle om de hele rijtjes te zien.</span>

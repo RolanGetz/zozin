@@ -18,18 +18,18 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: 80,
-          background: "#14161c",
-          color: "#f3f4f6",
+          background: "#191714",
+          color: "#F5F0E7",
           fontFamily: "sans-serif",
         }}
       >
         <svg width="120" height="120" viewBox="0 0 512 512">
-          <rect width="512" height="512" rx="112" fill="#dc5a28" />
-          <path fill="#fff" transform="translate(146.3 126.3) scale(5.7) translate(-3.9 45.5)" d={Z_PATH} />
+          <rect width="512" height="512" rx="112" fill="#E9BC35" />
+          <path fill="#211E1A" transform="translate(146.3 126.3) scale(5.7) translate(-3.9 45.5)" d={Z_PATH} />
         </svg>
         <div style={{ marginTop: 48, fontSize: 76, fontWeight: 700, lineHeight: 1.1 }}>Sterke werkwoorden</div>
-        <div style={{ fontSize: 76, fontWeight: 700, color: "#f08a4b" }}>oefenen</div>
-        <div style={{ marginTop: 28, fontSize: 34, color: "#a1a7b3" }}>
+        <div style={{ fontSize: 76, fontWeight: 700, color: "#F2CA50" }}>oefenen</div>
+        <div style={{ marginTop: 28, fontSize: 34, color: "#BEB5A9" }}>
           Verleden tijd · voltooid deelwoord · hebben of zijn
         </div>
       </div>

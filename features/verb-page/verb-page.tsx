@@ -61,7 +61,7 @@ export function VerbPage({ page }: { page: Page }) {
             <span className="capitalize">{name}</span>
             <span className="text-muted-foreground">: verleden tijd en voltooid deelwoord</span>
           </h1>
-          {page.verbs.some(isB1) && <Badge variant="outline" className="border-primary/40 text-primary">B1</Badge>}
+          {page.verbs.some(isB1) && <Badge variant="outline" className="border-primary/40 text-primary-text">B1</Badge>}
           <p className="text-lg leading-relaxed text-muted-foreground">{pageAnswer(page)}</p>
         </header>
       </div>
@@ -109,7 +109,7 @@ export function VerbPage({ page }: { page: Page }) {
           </ul>
           {pattern && (
             <p className="text-sm">
-              <Link href={`/klinkerwisseling#${patternId(pattern)}`} className="font-medium text-primary hover:underline">
+              <Link href={`/klinkerwisseling#${patternId(pattern)}`} className="font-medium text-primary-text hover:underline">
                 Alle werkwoorden met {pattern} →
               </Link>
             </p>
@@ -203,7 +203,7 @@ function Example({ verb }: { verb: Verb }) {
         <p className="text-lg" lang="nl">
           {markPastForm(example.sentence, verb.pastSingular).map((part, index) =>
             part.form ? (
-              <strong key={index} className="font-semibold text-primary">
+              <strong key={index} className="font-semibold text-primary-text">
                 {part.text}
               </strong>
             ) : (
