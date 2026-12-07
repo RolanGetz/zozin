@@ -88,7 +88,7 @@ export function VerbCard({ verb, result, onCheck, onNext, onSkip }: Props) {
               </p>
             )}
             {isB1(verb) && (
-              <Badge variant="outline" className="border-primary/40 text-primary">
+              <Badge variant="outline" className="border-primary/40 text-primary-text">
                 B1
               </Badge>
             )}
@@ -213,7 +213,7 @@ export function VerbCard({ verb, result, onCheck, onNext, onSkip }: Props) {
             )}
             {result?.auxiliary.partial && (
               <p className="flex items-center gap-1.5 text-sm text-muted-foreground">
-                <Info className="size-4 shrink-0" />
+                <Info className="size-4 shrink-0 text-info" />
                 Goed! Ook {auxiliary === "hebben" ? "zijn" : "hebben"} is mogelijk.
               </p>
             )}

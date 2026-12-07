@@ -11,13 +11,14 @@
     "build": "pnpm build:widget && next build",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "check": "pnpm typecheck && pnpm lint && pnpm test:coverage",
     "build:widget": "vite build --config widget/vite.config.mts && node -e \"require('fs').renameSync('widget/dist/index.html','widget/dist/trainer.html')\"",
-    "illustrations": "node scripts/illustrations/illustrations.mjs"
+    "illustrations": "node scripts/illustrations/illustrations.mjs",
+    "icons": "node scripts/generate-icons.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/client": "2.4.0",

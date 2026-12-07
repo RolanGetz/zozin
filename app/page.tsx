@@ -19,7 +19,7 @@ export default function Home() {
           {verbs.length} sterke werkwoorden · {b1Count} op B1-niveau
         </p>
         <h1 className="text-4xl font-bold tracking-tight text-balance sm:text-5xl">
-          Leer de <span className="text-primary">sterke werkwoorden</span> zonder gedoe
+          Leer de <span className="text-primary-text">sterke werkwoorden</span> zonder gedoe
         </h1>
         <p className="mx-auto max-w-xl text-lg text-pretty text-muted-foreground">
           Oefen de verleden tijd, het voltooid deelwoord en het juiste hulpwerkwoord. Gratis, zonder

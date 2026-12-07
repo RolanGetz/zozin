@@ -39,7 +39,7 @@ export function SiteFooter() {
       <div className="mx-auto grid w-full max-w-4xl grid-cols-3 gap-x-4 gap-y-6 px-4 py-6 text-sm text-muted-foreground sm:grid-cols-4 sm:gap-x-6 sm:py-10">
         <div className="hidden space-y-1 sm:block">
           <p className="font-semibold tracking-tight text-foreground">
-            Zo<span className="text-primary">Zin</span>
+            ZoZin
           </p>
           <p>Gratis, zonder account en open source.</p>
         </div>

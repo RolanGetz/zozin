@@ -69,7 +69,7 @@ export function VerbList() {
         <p className="max-w-2xl text-muted-foreground">
           Infinitief, verleden tijd en voltooid deelwoord in één overzicht. Verberg een kolom om jezelf
           te overhoren en tik op een cel om het antwoord te zien. Liever per rijtje leren?{" "}
-          <Link href="/klinkerwisseling" className="font-medium text-primary hover:underline">
+          <Link href="/klinkerwisseling" className="font-medium text-primary-text hover:underline">
             Werkwoorden per klinkerwisseling
           </Link>
           .
@@ -160,7 +160,7 @@ export function VerbList() {
                     <Link
                       href={`/werkwoord/${verbSlug(verb.infinitive)}`}
                       prefetch={false}
-                      className="underline-offset-4 hover:text-primary hover:underline"
+                      className="underline-offset-4 hover:text-primary-text hover:underline"
                     >
                       {verb.infinitive}
                     </Link>
@@ -168,7 +168,7 @@ export function VerbList() {
                       <span className="block text-xs font-normal text-muted-foreground italic">{verb.hint}</span>
                     )}
                     {isB1(verb) && (
-                      <Badge variant="outline" className="ml-1.5 border-primary/40 px-1.5 py-0 text-[0.65rem] text-primary">
+                      <Badge variant="outline" className="ml-1.5 border-primary/40 px-1.5 py-0 text-[0.65rem] text-primary-text">
                         B1
                       </Badge>
                     )}

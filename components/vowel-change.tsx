@@ -1,11 +1,11 @@
 import type { MarkedWord } from "@/core/verb-page"
 
-/** A word with its changing vowel in the primary colour: zw<e>mmen. */
+/** A word with its changing vowel in the contrasting primary text colour: zw<e>mmen. */
 export function Marked({ word }: { word: MarkedWord }) {
   return (
     <>
       {word.before}
-      <span className="text-primary">{word.vowel}</span>
+      <span className="text-primary-text">{word.vowel}</span>
       {word.after}
     </>
   )

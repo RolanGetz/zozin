@@ -7,6 +7,8 @@ import { cn } from "@/lib/utils";
 import { SITE } from "@/lib/site";
 import { Button } from "@/components/ui/button";
 import { ThemeSwitcher } from "@/components/theme-switcher";
+import logo from "@/public/icons/icon-192.png";
+import logoDark from "@/public/icons/icon-192-dark.png";
 
 const NAV = [
   { href: "/oefenen", label: "Oefenen" },
@@ -26,16 +28,22 @@ export function SiteHeader() {
           className="mr-3 flex items-center gap-2 font-semibold tracking-tight"
         >
           <Image
-            src="/icons/icon-192.png"
+            src={logo}
             alt=""
             width={28}
             height={28}
-            className="rounded-[7px]"
+            className="dark:hidden"
             priority
           />
-          <span className="hidden sm:inline">
-            Zo<span className="text-primary">Zin</span>
-          </span>
+          <Image
+            src={logoDark}
+            alt=""
+            width={28}
+            height={28}
+            className="hidden dark:block"
+            priority
+          />
+          <span className="hidden text-foreground sm:inline">ZoZin</span>
         </Link>
         <nav className="flex items-center gap-1 text-sm">
           {NAV.map(({ href, label }) => {
