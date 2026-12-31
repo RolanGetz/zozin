@@ -370,5 +370,86 @@
     "cast": [
       "TOM"
     ]
+  },
+  "worden": {
+    "sentence": "Sara werd ziek.",
+    "meaning": "In een andere toestand komen, bijvoorbeeld ziek, moe of oud. Ook: een beroep krijgen.",
+    "gloss": "Sara became ill",
+    "scene": "Sara sits on a sofa at home, wrapped in a big orange blanket over her usual clothes, shivering, with a red nose and tired eyes, holding a white tissue; a steaming cup of tea stands on a small table next to her. No thermometer, no medicine box.",
+    "cast": [
+      "SARA"
+    ]
+  },
+  "zeggen": {
+    "sentence": "Ama zei goeiemorgen tegen de buschauffeur.",
+    "meaning": "Woorden uitspreken; iets met woorden laten weten.",
+    "gloss": "Ama said good morning to the bus driver",
+    "scene": "Ama steps through the open front door of an orange city bus, mouth open as she speaks, one hand raised in a friendly greeting; the driver (not a recurring character, grey uniform) sits behind the wheel, turned towards her, and smiles back. No speech bubble, no bus number, no destination sign, no logo.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "zien": {
+    "sentence": "Ama zag een eekhoorn in het bos.",
+    "meaning": "Met je ogen merken dat iets of iemand er is.",
+    "gloss": "Ama saw a squirrel in the forest",
+    "scene": "In a quiet forest Ama stops on the path, eyes wide open and delighted, looking at an orange-red squirrel with a bushy tail that sits on a low branch close to her and holds a nut; only a few simple tree trunks behind them. Ama does not point.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "zijn": {
+    "sentence": "Tom was moe.",
+    "meaning": "Zeggen hoe, wie of wat iemand of iets is. Ook: ergens aanwezig zijn.",
+    "gloss": "Tom was tired",
+    "scene": "After a long working day Tom sits slumped in an armchair in the living room, still wearing his shoes, eyes half closed, yawning with one hand in front of his mouth; his orange work bag has been dropped on the floor beside him. He is awake, not sleeping, and not ill.",
+    "cast": [
+      "TOM"
+    ]
+  },
+  "zingen": {
+    "sentence": "Ama zong een lied.",
+    "meaning": "Met je stem muziek maken.",
+    "gloss": "Ama sang a song",
+    "scene": "Ama stands on a small, low stage, eyes closed and mouth wide open, singing with feeling into an orange microphone in one hand, her other arm stretched out; the backs of the heads of three listeners (not recurring characters, grey clothes) are visible at the bottom. No music notes, no text, no banner.",
+    "cast": [
+      "AMA"
+    ]
+  },
+  "zitten": {
+    "sentence": "Lies zat op een bank in het park.",
+    "meaning": "Op je billen rusten, bijvoorbeeld op een stoel. Ook: ergens in zijn, zoals een sleutel in een tas.",
+    "gloss": "Lies sat on a bench in the park",
+    "scene": "Lies sits relaxed on an orange park bench, hands in her lap, feet on the ground, smiling and enjoying the sun; the whole bench and her sitting posture are clearly visible from the side at a slight angle; one tree and some grass behind her.",
+    "cast": [
+      "LIES"
+    ]
+  },
+  "zoeken": {
+    "sentence": "Sara zocht haar sleutels.",
+    "meaning": "Proberen iets of iemand te vinden.",
+    "gloss": "Sara looked for her keys",
+    "scene": "In the living room Sara kneels next to a sofa, lifts a cushion and looks under it with a worried face; her orange handbag lies open and upside down on the floor with a few things spilled out of it (a wallet, a tissue pack, a hairbrush). No keys are visible anywhere.",
+    "cast": [
+      "SARA"
+    ]
+  },
+  "zullen": {
+    "sentence": "Sara zou graag op vakantie gaan.",
+    "meaning": "Hulpwerkwoord voor de toekomst. Met 'zou graag': iets willen dat nu nog niet zo is.",
+    "gloss": "Sara would like to go on holiday",
+    "scene": "Sara sits at an office desk with a closed laptop, chin resting on her hand, and gazes dreamily with a longing smile at a large framed picture on the wall: a simple sunny beach with a blue sea and an orange parasol. Rain runs down the window next to her. No thought bubble, no text, no suitcase.",
+    "cast": [
+      "SARA"
+    ]
+  },
+  "zwemmen": {
+    "sentence": "Tom zwom in de zee.",
+    "meaning": "Door het water vooruitgaan door je armen en benen te bewegen.",
+    "gloss": "Tom swam in the sea",
+    "scene": "Tom swims in a calm blue sea towards the right, seen from the side: head, shoulders and one stretched arm above the water, small splashes behind his feet; bare shoulders instead of his usual clothes, round glasses on, happy face. A narrow strip of sandy beach with a few bushes in the background. No orange object in this picture.",
+    "cast": [
+      "TOM"
+    ]
   }
 }
