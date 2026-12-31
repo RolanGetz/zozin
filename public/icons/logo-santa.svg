@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="796" viewBox="278 118 796 796">
+  <title>ZoZin — holiday season</title>
+  <g id="speech-bubble">
+    <path id="bubble" d="M390 340H710A80 80 0 0 1 790 420V720A80 80 0 0 1 710 800H450L310 890V420A80 80 0 0 1 390 340Z"
+          fill="#F8D33F" stroke="#E43A40" stroke-width="40" stroke-linejoin="round"/>
+    <path id="letter-z" d="M420 460H660L420 680H660"
+          fill="none" stroke="#181716" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="santa-hat" transform="matrix(7.768 1.912 -1.912 7.768 302.853 -11.843)">
+    <g id="hat-outline" fill="#E43A40" stroke="#E43A40" stroke-width="5" stroke-linejoin="round">
+      <circle cx="92" cy="31" r="7"/>
+      <path d="M33.23 23.877A52.8 52.8 0 0 1 79.852 31.066A5.8 5.8 0 0 1 73.148 40.534A41.2 41.2 0 0 0 36.77 34.923A5.8 5.8 0 0 1 33.23 23.877Z"/>
+    </g>
+    <path id="red-cap" d="M33 25A20 20 0 0 1 65.494 9.383L92 30.588L91 34L83.5 35L72 27L33 31Z" fill="#E43A40"/>
+    <circle id="pom-pom" cx="92" cy="31" r="7" fill="#FFF"/>
+    <path id="front-white-trim" d="M33.23 23.877A52.8 52.8 0 0 1 79.852 31.066A5.8 5.8 0 0 1 73.148 40.534A41.2 41.2 0 0 0 36.77 34.923A5.8 5.8 0 0 1 33.23 23.877Z" fill="#FFF"/>
+  </g>
+</svg>
