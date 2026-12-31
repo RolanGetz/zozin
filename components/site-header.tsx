@@ -32,7 +32,7 @@ export function SiteHeader() {
             alt=""
             width={28}
             height={28}
-            className="dark:hidden"
+            className="dark:hidden in-data-[season=holiday]:hidden"
             priority
           />
           <Image
@@ -40,8 +40,16 @@ export function SiteHeader() {
             alt=""
             width={28}
             height={28}
-            className="hidden dark:block"
+            className="hidden dark:not-in-data-[season=holiday]:block"
             priority
+          />
+          {/* Holiday logo for both themes; lib/season.ts decides when it shows. */}
+          <Image
+            src="/icons/logo-santa.svg"
+            alt=""
+            width={44}
+            height={44}
+            className="hidden in-data-[season=holiday]:block"
           />
           <span className="hidden text-foreground sm:inline">ZoZin</span>
         </Link>
