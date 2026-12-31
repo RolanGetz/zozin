@@ -47,8 +47,8 @@ export function SiteHeader() {
           <Image
             src="/icons/logo-santa.svg"
             alt=""
-            width={44}
-            height={44}
+            width={36}
+            height={36}
             className="hidden in-data-[season=holiday]:block"
           />
           <span className="hidden text-foreground sm:inline">ZoZin</span>
